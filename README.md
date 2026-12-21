@@ -63,7 +63,8 @@ Without `--campaign` it runs over every campaign in `manifest.json`. It needs a 
 `translations/generated/` and is **unreviewed**. After editing
 `bulgaria-bureaucracy.bg.ts`, run `npm run export:authored`.
 
-Nothing under `translations/` is published: Adventures does not read it from this site yet.
+`npm run build:site` turns both folders into `translations/<id>.<locale>.json` on the published
+site, so committing a file there publishes it, reviewed or not.
 
 ## `site/`
 

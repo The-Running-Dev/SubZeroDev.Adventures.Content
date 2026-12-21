@@ -8,6 +8,18 @@ Append-only. Newest at the top. The rejected alternatives are the point — with
 
 ---
 
+### 2026-12-21 — Publish translation sidecars in the Pages feed
+
+Context: the entry below left open how translations reach Adventures.
+Chosen: `build:site` writes `translations/<id>.<locale>.json` beside the campaigns, in the
+sidecar format Adventures already reads. The manifest is unchanged, so ServiceContract is too.
+An attached module's strings are repeated in its host's sidecar.
+Rejected: a sync script in Adventures (a manual copy after every publish); listing sidecars in the
+manifest (needs a contract change and nothing reads it).
+Reversibility: cheap while Adventures keeps its own copies as a fallback.
+
+---
+
 ### 2026-12-21 — `translate` lives here; its output is committed, not published
 
 Context: the script that fills in missing translations was in Adventures, one campaign per run,
