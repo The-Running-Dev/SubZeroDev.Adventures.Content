@@ -1,0 +1,547 @@
+{
+  "$comment": "Machine translation of bulgaria-inheritance 2.0.0 into bg by gpt-6-sol (codex). Not reviewed. Authored text in translations/authored/bulgaria-inheritance.bg.json wins.",
+  "origin": "machine",
+  "model": "gpt-6-sol",
+  "entries": {
+    "$catalog.contentNotice": {
+      "text": "Семейни конфликти, полицейски и съдебни производства, щети на имущество, хумор на ръба на подкупа и изоставяне.",
+      "source": "080102eb11dfcd"
+    },
+    "$catalog.description": {
+      "text": "Семейни имоти, доказателства, съседи, съд и закони покрай доматите — вече със значително повече начини доматите да се окажат нечия собственост.",
+      "source": "178ac7349f4140"
+    },
+    "$catalog.duration": {
+      "text": "10–15 мин за всеки маршрут",
+      "source": "126948cbe5f522"
+    },
+    "$catalog.title": {
+      "text": "Наследство",
+      "source": "075d68c98c3507"
+    },
+    "inheritance.achievement_neighbour_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_neighbour_route_event_1a.name": {
+      "text": "Открито: показанията на съседа",
+      "source": "0bf6f4c792e3c4"
+    },
+    "inheritance.achievement_neighbour_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_neighbour_route_event_1b.name": {
+      "text": "Открито: показанията на съседа",
+      "source": "0bf6f4c792e3c4"
+    },
+    "inheritance.achievement_neighbour_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_neighbour_route_event_2a.name": {
+      "text": "Открито: показанията на съседа",
+      "source": "0bf6f4c792e3c4"
+    },
+    "inheritance.achievement_neighbour_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_neighbour_route_event_2b.name": {
+      "text": "Открито: показанията на съседа",
+      "source": "0bf6f4c792e3c4"
+    },
+    "inheritance.achievement_police_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_police_route_event_1a.name": {
+      "text": "Открито: полицейският доклад",
+      "source": "0b385adecb6523"
+    },
+    "inheritance.achievement_police_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_police_route_event_1b.name": {
+      "text": "Открито: полицейският доклад",
+      "source": "0b385adecb6523"
+    },
+    "inheritance.achievement_police_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_police_route_event_2a.name": {
+      "text": "Открито: полицейският доклад",
+      "source": "0b385adecb6523"
+    },
+    "inheritance.achievement_police_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_police_route_event_2b.name": {
+      "text": "Открито: полицейският доклад",
+      "source": "0b385adecb6523"
+    },
+    "inheritance.achievement_records_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_records_route_event_1a.name": {
+      "text": "Открито: бележката на архивиста",
+      "source": "1569c0292eb8b4"
+    },
+    "inheritance.achievement_records_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_records_route_event_1b.name": {
+      "text": "Открито: бележката на архивиста",
+      "source": "1569c0292eb8b4"
+    },
+    "inheritance.achievement_records_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_records_route_event_2a.name": {
+      "text": "Намерено: бележката на архиваря",
+      "source": "1569c0292eb8b4"
+    },
+    "inheritance.achievement_records_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "inheritance.achievement_records_route_event_2b.name": {
+      "text": "Намерено: бележката на архиваря",
+      "source": "1569c0292eb8b4"
+    },
+    "inheritance.campaign.description": {
+      "text": "Спор за селски имот, който минава през доказателства, съседи, полиция, адвокати, съд и споразумение, а после продължава да живее свой живот в една спорна леха с домати.",
+      "source": "11ff0491cd95d2"
+    },
+    "inheritance.campaign.title": {
+      "text": "Наследство",
+      "source": "075d68c98c3507"
+    },
+    "inheritance.ending_abandonment.text": {
+      "text": "Къщата без наследник\n\nТръгвате си. Тревата прекрачва спорната граница преди който и да било роднина.",
+      "source": "053cee0e2ed870"
+    },
+    "inheritance.ending_archivist_becomes_family_friend.text": {
+      "text": "Архиварят идва за Коледа\n\nАрхиварят приема разплитането на семейните Ви документи толкова присърце, че го канят на обяда по случай споразумението, после на следващия имен ден, а накрая — на всяко семейно събиране отсега нататък.",
+      "source": "15fa2b9ecd1639"
+    },
+    "inheritance.ending_buyout.text": {
+      "text": "Един собственик, пет разписки\n\nИзкупувате останалите дялове и наследявате покрива, доматите и всички бъдещи непоискани съвети и за двете.",
+      "source": "19daf4ce663ec8"
+    },
+    "inheritance.ending_court_victory.text": {
+      "text": "Съдебният протокол\n\nРешението урежда собствеността на дванайсет страници. Никой в семейството не ги тълкува по един и същи начин дори два пъти.",
+      "source": "1d8c1c3113195b"
+    },
+    "inheritance.ending_everyone_settles_but_the_tomatoes.text": {
+      "text": "Собствеността е уредена, доматите — не\n\nДокументите са подписани, заверени и внесени. Леля Ви продължава да се грижи за доматите, сякаш нищо не се е случило, и честно казано, вече никой не смее да я спре.",
+      "source": "0e12e880703fff"
+    },
+    "inheritance.ending_family_peace.text": {
+      "text": "Отново заедно на масата\n\nИзползвате бележката на архиваря, за да изложите фактите, без да накърните ничие достойнство. Колкото и да е странно, семейството отново може да обядва заедно.",
+      "source": "064abbf7ac3316"
+    },
+    "inheritance.ending_family_war.text": {
+      "text": "Войната за наследството\n\nПолицейският протокол подрежда фактите, докато семейството усъвършенства всички останали начини да си причинява вреда.",
+      "source": "1c372856ba451f"
+    },
+    "inheritance.ending_informal_settlement_over_rakia.text": {
+      "text": "Решено на прага, неофициално\n\nДвама братовчеди, които не са си говорили от десет години, се озовават на един и същи праг в полунощ, споделят бутилка ракия и уреждат всичко с думи. Никой не го записва. Някак си уговорката издържа.",
+      "source": "190ab63e5cc21a"
+    },
+    "inheritance.ending_lawyer_bills_more_than_the_land_is_worth.text": {
+      "text": "Победа, технически погледнато\n\nПечелите делото безусловно. Когато сумират адвокатските хонорари, те надхвърлят оценката на земята с толкова, че на следващия семеен обяд никой не иска да изрече разликата на глас.",
+      "source": "01e2880f03315e"
+    },
+    "inheritance.ending_mediation_becomes_a_second_dispute.text": {
+      "text": "Нов спор за стария спор\n\nСрещата с посредник решава въпроса за имота и отприщва съвсем нов спор кой се е справил по-добре с посредничеството. За този спор няма нотариален акт, който да го реши.",
+      "source": "0c714353ab96f6"
+    },
+    "inheritance.ending_police_file_grows_a_life_of_its_own.text": {
+      "text": "Преписката надживява спора\n\nКъм същата преписка продължават да се добавят нови жалби — за кола, ограда, коза — докато тя става по-дебела, отколкото някога е бил нотариалният акт, а никой вече не помни за какво изобщо е бил първоначалният спор.",
+      "source": "05e051310ba09b"
+    },
+    "inheritance.ending_settlement.text": {
+      "text": "Селското споразумение\n\nПодписите не раждат обич, но очертават граница, край която всички могат да живеят.",
+      "source": "0fdbaf098774df"
+    },
+    "inheritance.ending_the_house_becomes_a_rental.text": {
+      "text": "Никой не печели, всички получават дял\n\nИзтощено от цялата история, семейството се съгласява да дава къщата под наем и да дели приходите поравно. Насаме всички признават, че това е най-добре работещото решение, което семейството е вземало от трийсет години.",
+      "source": "1b089aee5bfc2f"
+    },
+    "inheritance.ending_the_missing_deed_names_someone_else.text": {
+      "text": "Трети братовчед, когото никога не сте срещали\n\nНамерената нотариална документация действително решава всичко — в полза на трети братовчед, който сега живее в Чикаго и нито веднъж не е споменавал, че притежава леха с домати в България.",
+      "source": "0876fd924f534f"
+    },
+    "inheritance.ending_the_village_writes_a_song_about_it.text": {
+      "text": "Вече е фолклор\n\nСпорът става толкова неизменна част от разговорите в селото, че на следващата сватба някой му посвещава чалга песен. Технически погледнато, вече сте известни. Това обаче не помага с доматите.",
+      "source": "1a2470d12bffc4"
+    },
+    "inheritance.neighbour_route_1.listen": {
+      "text": "Запишете важните дати",
+      "source": "08147862e3a7d3"
+    },
+    "inheritance.neighbour_route_1.push": {
+      "text": "Оставете историята от 1994 г. да стигне до края си",
+      "source": "1d533249661616"
+    },
+    "inheritance.neighbour_route_1.text": {
+      "text": "Майка Ви изброява имена и дати и описва с криминалистична точност кой не е донесъл салата на едно събиране през 1994 г.",
+      "source": "06f56f98500cbe"
+    },
+    "inheritance.neighbour_route_2.improvise": {
+      "text": "Преговаряйте първо с най-спокойния клон на рода",
+      "source": "158a9d4587930f"
+    },
+    "inheritance.neighbour_route_2.prepare": {
+      "text": "Поканете всички съсобственици на преговори с посредник",
+      "source": "0592bbfdae0990"
+    },
+    "inheritance.neighbour_route_2.text": {
+      "text": "Най-възрастният съсед в селото помни границата отпреди оградата и споразумението отпреди кавгата, която го замени.",
+      "source": "069635bd881e0b"
+    },
+    "inheritance.neighbour_route_3.favour": {
+      "text": "Поискайте да Ви върнат заслужената услуга",
+      "source": "117faca3fd4b17"
+    },
+    "inheritance.neighbour_route_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "inheritance.neighbour_route_3.steady": {
+      "text": "Използвайте подготвеното",
+      "source": "13e8862a2dd2e1"
+    },
+    "inheritance.neighbour_route_3.text": {
+      "text": "Селското събрание бавно превръща свидетелските показания в преговори, а кафето задържа всички по местата им — поне технически, макар и с неохота.",
+      "source": "0a1f520d835f1f"
+    },
+    "inheritance.neighbour_route_4.ending_buyout": {
+      "text": "Един собственик, пет разписки",
+      "source": "0ebf8032c31a1f"
+    },
+    "inheritance.neighbour_route_4.ending_everyone_settles_but_the_tomatoes": {
+      "text": "Собствеността е уредена, доматите — не",
+      "source": "176f0b03cf7232"
+    },
+    "inheritance.neighbour_route_4.ending_mediation_becomes_a_second_dispute": {
+      "text": "Нов спор за стария спор",
+      "source": "04add1beaaa0e8"
+    },
+    "inheritance.neighbour_route_4.ending_settlement": {
+      "text": "Селското споразумение",
+      "source": "174aa24d867917"
+    },
+    "inheritance.neighbour_route_4.ending_the_village_writes_a_song_about_it": {
+      "text": "Вече е фолклор",
+      "source": "11e3fd1ea20a05"
+    },
+    "inheritance.neighbour_route_4.ending_the_village_writes_a_song_about_it_fail": {
+      "text": "За този край е нужна още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "inheritance.neighbour_route_4.text": {
+      "text": "Сега роднините могат да се споразумеят, да разменят дяловете си или да запазят спора като най-трайната и най-обичаната семейна традиция.",
+      "source": "0175126eebd4be"
+    },
+    "inheritance.neighbour_route_event_1.text": {
+      "text": "Денят добавя своя поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "inheritance.neighbour_route_event_1a.proceed": {
+      "text": "Запишете разказа на съседа за границата",
+      "source": "1a0c5fdd21705f"
+    },
+    "inheritance.neighbour_route_event_1a.text": {
+      "text": "Забравена снимка позволява да се датира старият ограден зид с точност и показва всички усмихнати край него. Явно някога са били в добри отношения.",
+      "source": "04fa4859765279"
+    },
+    "inheritance.neighbour_route_event_1b.proceed": {
+      "text": "Измерете оградата, преди да изслушате историята",
+      "source": "16675f0d2c6cb6"
+    },
+    "inheritance.neighbour_route_event_1b.text": {
+      "text": "Историята се разраства с кръщене, семейна вражда и сватба, а някъде по средата парцелът изчезва напълно от разказа.",
+      "source": "182adabcd1e63a"
+    },
+    "inheritance.neighbour_route_event_2.text": {
+      "text": "Заложеното прекъсване пристига точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "inheritance.neighbour_route_event_2a.proceed": {
+      "text": "Изгответе споразумение за съвместно ползване",
+      "source": "0eb35b1326853d"
+    },
+    "inheritance.neighbour_route_event_2a.text": {
+      "text": "Двама съсобственици идват готови да се споразумеят, единствено защото последният автобус за вкъщи тръгва в четири.",
+      "source": "1fe838d8bc9514"
+    },
+    "inheritance.neighbour_route_event_2b.proceed": {
+      "text": "Предложете да изкупите най-малките дялове",
+      "source": "0e28aaefd49398"
+    },
+    "inheritance.neighbour_route_event_2b.text": {
+      "text": "Един братовчед пристига със закъснение и вади тайно споразумение, написано на ръка върху бланка на хотел, за който никой не знае къде се намира.",
+      "source": "09386d8527d303"
+    },
+    "inheritance.police_route_1.listen": {
+      "text": "Повикайте полицията, преди да влезете",
+      "source": "1aa9aec3c012d8"
+    },
+    "inheritance.police_route_1.push": {
+      "text": "Влезте и обяснете после",
+      "source": "11e3b49d649485"
+    },
+    "inheritance.police_route_1.text": {
+      "text": "Новият катинар веднага поддава на ножицата за болтове. До минута семейната група в WhatsApp е в пълна бойна готовност.",
+      "source": "044dcd0d9e93ca"
+    },
+    "inheritance.police_route_2.improvise": {
+      "text": "Започнете веднага да поправяте покрива",
+      "source": "0b01276522b023"
+    },
+    "inheritance.police_route_2.prepare": {
+      "text": "Документирайте всеки ремонт и всеки дефект",
+      "source": "170c3a05b54bd8"
+    },
+    "inheritance.police_route_2.text": {
+      "text": "Полицията описва оградата, катинара, липсващите нотариални актове и шест взаимно изключващи се версии за случилото се миналия вторник.",
+      "source": "119fab25f2f461"
+    },
+    "inheritance.police_route_3.favour": {
+      "text": "Поискайте услугата, която Ви дължат",
+      "source": "117faca3fd4b17"
+    },
+    "inheritance.police_route_3.favour_fail": {
+      "text": "Засега никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "inheritance.police_route_3.steady": {
+      "text": "Използвайте подготвеното",
+      "source": "13e8862a2dd2e1"
+    },
+    "inheritance.police_route_3.text": {
+      "text": "Самото състояние на имота се превръща в доказателство: счупени прозорци, подозрително добре ремонтиран покрив, отглеждани домати и една стая, за която никой в семейството не признава, че е негова.",
+      "source": "05599f949d438c"
+    },
+    "inheritance.police_route_4.ending_abandonment": {
+      "text": "Къщата без наследник",
+      "source": "073d4b9a2426ca"
+    },
+    "inheritance.police_route_4.ending_family_war": {
+      "text": "Войната за наследството",
+      "source": "1621affcf40d10"
+    },
+    "inheritance.police_route_4.ending_informal_settlement_over_rakia": {
+      "text": "Решено на прага, неофициално",
+      "source": "1b98ac8f373d23"
+    },
+    "inheritance.police_route_4.ending_police_file_grows_a_life_of_its_own": {
+      "text": "Протоколът надживява спора",
+      "source": "0c3637fabc728f"
+    },
+    "inheritance.police_route_4.ending_the_house_becomes_a_rental": {
+      "text": "Никой не побеждава, всеки получава дял",
+      "source": "18bb4c7066ca2b"
+    },
+    "inheritance.police_route_4.ending_the_house_becomes_a_rental_fail": {
+      "text": "За този финал е нужна още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "inheritance.police_route_4.text": {
+      "text": "Протоколът не позволява откровени измислици, но не укротява гнева. Трябва да решите дали къщата си струва войната, която вече е официално описана в него.",
+      "source": "0749474634cb52"
+    },
+    "inheritance.police_route_event_1.text": {
+      "text": "И денят внася своя поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "inheritance.police_route_event_1a.proceed": {
+      "text": "Запазете номера на протокола",
+      "source": "195a1e0148fb4c"
+    },
+    "inheritance.police_route_event_1a.text": {
+      "text": "Пристигналият полицай разпознава парцела от стар спор за границата и възстановява скицата му по памет.",
+      "source": "16da542fa8c08b"
+    },
+    "inheritance.police_route_event_1b.proceed": {
+      "text": "Настоявайте, че за семейни въпроси не е нужен протокол",
+      "source": "1e0bcae2863528"
+    },
+    "inheritance.police_route_event_1b.text": {
+      "text": "Преди залез един братовчед сваля отрязания катинар и тихомълком го заменя със значително по-голям.",
+      "source": "12051b847d9b66"
+    },
+    "inheritance.police_route_event_2.text": {
+      "text": "Предварително заложена спънка се появява точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "inheritance.police_route_event_2a.proceed": {
+      "text": "Предложете имота на другия клон на семейството",
+      "source": "0a4a76b6a5569f"
+    },
+    "inheritance.police_route_event_2a.text": {
+      "text": "Влажната стена разкрива стар зазидан вход, който съвпада точно с първоначалната скица към нотариалния акт.",
+      "source": "0c329747d8e633"
+    },
+    "inheritance.police_route_event_2b.proceed": {
+      "text": "Подгответе се за последен сблъсък",
+      "source": "0979f1005c3128"
+    },
+    "inheritance.police_route_event_2b.text": {
+      "text": "През нощта буря поврежда покрива и на сутринта всяка до една позиция в преговорите струва повече.",
+      "source": "18b0961afc1701"
+    },
+    "inheritance.property_inheritance.choice_accept_tomato_logic": {
+      "text": "Изслушайте съседите, преди да оспорите доматения закон",
+      "source": "0d2b722d5702dd"
+    },
+    "inheritance.property_inheritance.choice_call_mother": {
+      "text": "Попитайте роднините и съседите какво се е случило",
+      "source": "0962a49535acc0"
+    },
+    "inheritance.property_inheritance.choice_consult_lawyer": {
+      "text": "Занесете документите направо на адвокат",
+      "source": "0ca98bf4487ed3"
+    },
+    "inheritance.property_inheritance.choice_cut_padlock": {
+      "text": "Срежете катинара и наложете решение",
+      "source": "03b7522e79adda"
+    },
+    "inheritance.property_inheritance.choice_request_records": {
+      "text": "Намерете старите документи",
+      "source": "0bfffada0960e1"
+    },
+    "inheritance.property_inheritance.text": {
+      "text": "Леля Ви твърди, че целият имот е неин, защото лично се грижи за доматите от 1998 г. Новината идва с един изчезнал нотариален акт, петима самоуверени роднини и група в WhatsApp, която не е мигвала от три дни.",
+      "source": "1fe626fc071df6"
+    },
+    "inheritance.records_route_1.listen": {
+      "text": "Оставете архивиста да обясни бележките",
+      "source": "079f60ca459645"
+    },
+    "inheritance.records_route_1.push": {
+      "text": "Снимайте всичко преди обяд",
+      "source": "196bbf7d50773b"
+    },
+    "inheritance.records_route_1.text": {
+      "text": "Кадастралният архив пази три плана: стар, по-стар и онзи, който всички цитират уверено, а никой не може дори да разгъне.",
+      "source": "079989b6c2fab3"
+    },
+    "inheritance.records_route_2.improvise": {
+      "text": "Започнете с най-стария нотариален акт",
+      "source": "0f64c696a75f23"
+    },
+    "inheritance.records_route_2.prepare": {
+      "text": "Подгответе папка с доказателства, подредени по дати",
+      "source": "101ff3b47170f8"
+    },
+    "inheritance.records_route_2.text": {
+      "text": "Изгубен нотариален акт изплува в общински указател под втория, по-творчески начин, по който дядо Ви е изписвал името си.",
+      "source": "164327f15de85e"
+    },
+    "inheritance.records_route_3.favour": {
+      "text": "Потърсете услугата, която Ви дължат",
+      "source": "117faca3fd4b17"
+    },
+    "inheritance.records_route_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "inheritance.records_route_3.steady": {
+      "text": "Използвайте това, което сте подготвили",
+      "source": "13e8862a2dd2e1"
+    },
+    "inheritance.records_route_3.text": {
+      "text": "Адвокатът сравнява подписи, а семейството сравнява спомени; нито едното занимание не води до нещо, което дори да напомня тишина.",
+      "source": "06907a3945e330"
+    },
+    "inheritance.records_route_4.ending_archivist_becomes_family_friend": {
+      "text": "Архивистът идва за Коледа",
+      "source": "104f5463da3d1d"
+    },
+    "inheritance.records_route_4.ending_archivist_becomes_family_friend_fail": {
+      "text": "За този край е нужна още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "inheritance.records_route_4.ending_court_victory": {
+      "text": "Съдебният протокол",
+      "source": "149ca8c7955cdc"
+    },
+    "inheritance.records_route_4.ending_family_peace": {
+      "text": "Масата след делото",
+      "source": "098dfcee234d3d"
+    },
+    "inheritance.records_route_4.ending_lawyer_bills_more_than_the_land_is_worth": {
+      "text": "Техническа победа",
+      "source": "0014e79b0f837e"
+    },
+    "inheritance.records_route_4.ending_the_missing_deed_names_someone_else": {
+      "text": "Трети братовчед, когото никога не сте срещали",
+      "source": "0c71a331adab1f"
+    },
+    "inheritance.records_route_4.text": {
+      "text": "В съда доказателствата и семейните легенди най-сетне сядат на отделни маси. Вие решавате колко тежко да се стовари една съдебна победа.",
+      "source": "1c1a363b8adf2e"
+    },
+    "inheritance.records_route_event_1.text": {
+      "text": "Денят добавя и своя поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "inheritance.records_route_event_1a.proceed": {
+      "text": "Запазете препратката към указателя",
+      "source": "11781a74d9d9fc"
+    },
+    "inheritance.records_route_event_1a.text": {
+      "text": "Архиварят разпознава бележка, която свързва липсващия нотариален акт точно с правилния имот, и изглежда леко горд със себе си.",
+      "source": "18b9c50e3cf17b"
+    },
+    "inheritance.records_route_event_1b.proceed": {
+      "text": "Поръчайте незабавно ново геодезическо заснемане",
+      "source": "19ca57fd0ad998"
+    },
+    "inheritance.records_route_event_1b.text": {
+      "text": "На снимките Ви се вижда — прекрасно и съвършено безполезно — картата на грешното село.",
+      "source": "0343be5d5adb2c"
+    },
+    "inheritance.records_route_event_2.text": {
+      "text": "Предварително заложено прекъсване настъпва точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "inheritance.records_route_event_2a.proceed": {
+      "text": "Попитайте адвоката за условията на споразумение",
+      "source": "04f876b621c560"
+    },
+    "inheritance.records_route_event_2a.text": {
+      "text": "Геодезистът намира стария граничен камък под малинов храст, точно там, където най-възрастният съсед се кълнеше, че е.",
+      "source": "0a3efef79fd592"
+    },
+    "inheritance.records_route_event_2b.proceed": {
+      "text": "Подгответе всички свидетели за съда",
+      "source": "037ac4aa4cd8c7"
+    },
+    "inheritance.records_route_event_2b.text": {
+      "text": "Свидетел отменя участието си, после изпраща гласово съобщение, което трае значително по-дълго, отколкото би продължило самото заседание.",
+      "source": "0b72c90073cdb0"
+    },
+    "inheritance.var_connections.label": {
+      "text": "Подкрепа от семейството",
+      "source": "08687769b139ff"
+    },
+    "inheritance.var_preparation.label": {
+      "text": "Доказателства",
+      "source": "0aa6e3e28058c9"
+    },
+    "inheritance.var_pressure.label": {
+      "text": "Семейно напрежение",
+      "source": "0c2d42c8b016d2"
+    }
+  }
+}

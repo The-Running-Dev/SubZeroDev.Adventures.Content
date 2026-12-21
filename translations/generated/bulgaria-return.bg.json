@@ -1,0 +1,543 @@
+{
+  "$comment": "Machine translation of bulgaria-return 2.0.0 into bg by gpt-6-sol (codex). Not reviewed. Authored text in translations/authored/bulgaria-return.bg.json wins.",
+  "origin": "machine",
+  "model": "gpt-6-sol",
+  "entries": {
+    "$catalog.contentNotice": {
+      "text": "Теми за миграция, семеен натиск, жилищни проблеми и носталгия по дома.",
+      "source": "1b14ebed95f8b6"
+    },
+    "$catalog.description": {
+      "text": "Завърнете се в България през града, селото или един доста проточил се престой в хотел.",
+      "source": "1e3cbe3ad0be3c"
+    },
+    "$catalog.duration": {
+      "text": "8–12 мин на маршрут",
+      "source": "04ed1e168b3c79"
+    },
+    "$catalog.title": {
+      "text": "Завръщане",
+      "source": "06affb5b6ab5a0"
+    },
+    "return.achievement_city_return_event_1a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_city_return_event_1a.name": {
+      "text": "Открито: градското посрещане",
+      "source": "103b5bd1cd9234"
+    },
+    "return.achievement_city_return_event_1b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_city_return_event_1b.name": {
+      "text": "Открито: градското посрещане",
+      "source": "103b5bd1cd9234"
+    },
+    "return.achievement_city_return_event_2a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_city_return_event_2a.name": {
+      "text": "Открито: градското посрещане",
+      "source": "103b5bd1cd9234"
+    },
+    "return.achievement_city_return_event_2b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_city_return_event_2b.name": {
+      "text": "Открито: градското посрещане",
+      "source": "103b5bd1cd9234"
+    },
+    "return.achievement_temporary_return_event_1a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_temporary_return_event_1a.name": {
+      "text": "Открито: хотелският регистър",
+      "source": "00a045fcff1948"
+    },
+    "return.achievement_temporary_return_event_1b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_temporary_return_event_1b.name": {
+      "text": "Открито: хотелският регистър",
+      "source": "00a045fcff1948"
+    },
+    "return.achievement_temporary_return_event_2a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_temporary_return_event_2a.name": {
+      "text": "Открито: хотелският регистър",
+      "source": "00a045fcff1948"
+    },
+    "return.achievement_temporary_return_event_2b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_temporary_return_event_2b.name": {
+      "text": "Открито: хотелският регистър",
+      "source": "00a045fcff1948"
+    },
+    "return.achievement_village_return_event_1a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_village_return_event_1a.name": {
+      "text": "Открито: картата на съседа",
+      "source": "07d647aee9ea88"
+    },
+    "return.achievement_village_return_event_1b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_village_return_event_1b.name": {
+      "text": "Открито: картата на съседа",
+      "source": "07d647aee9ea88"
+    },
+    "return.achievement_village_return_event_2a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_village_return_event_2a.name": {
+      "text": "Намерено: картата на съседа",
+      "source": "07d647aee9ea88"
+    },
+    "return.achievement_village_return_event_2b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "return.achievement_village_return_event_2b.name": {
+      "text": "Намерено: картата на съседа",
+      "source": "07d647aee9ea88"
+    },
+    "return.campaign.description": {
+      "text": "Завръщане у дома в три действия: пристигане, сблъсък с действителността и трудното изкуство наистина да останете.",
+      "source": "137b3eb10ab51a"
+    },
+    "return.campaign.title": {
+      "text": "Завръщане",
+      "source": "06affb5b6ab5a0"
+    },
+    "return.city_return_1.listen": {
+      "text": "Отговорете на всички въпроси, без да се правите на експерт по живота в чужбина",
+      "source": "14b580c2b8170f"
+    },
+    "return.city_return_1.push": {
+      "text": "Обяснете как работи митницата „там, където бяхте“",
+      "source": "06f8d5585c5198"
+    },
+    "return.city_return_1.text": {
+      "text": "Митничарят оглежда еспресо машината в багажа Ви, сякаш тя лично е подала молба за гражданство.",
+      "source": "0b01157bf4480e"
+    },
+    "return.city_return_2.improvise": {
+      "text": "Доверете се на снимките",
+      "source": "1a74e6bfb29042"
+    },
+    "return.city_return_2.prepare": {
+      "text": "Обадете се на хазяина преди огледа",
+      "source": "1376053150094c"
+    },
+    "return.city_return_2.text": {
+      "text": "Първият Ви хазяин обявява наема в евро, а носталгията — в левове. От апартамента се открива гледка към три отделни спора за паркиране.",
+      "source": "10aee33ef7324d"
+    },
+    "return.city_return_3.favour": {
+      "text": "Поискайте услугата, която сте си заслужили",
+      "source": "117faca3fd4b17"
+    },
+    "return.city_return_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "return.city_return_3.steady": {
+      "text": "Използвайте това, което сте подготвили",
+      "source": "13e8862a2dd2e1"
+    },
+    "return.city_return_3.text": {
+      "text": "Бивш колега Ви предлага полезни запознанства, дискретни предупреждения и бюро, което ще се освободи в мига, в който сегашният му притежател най-сетне премести принтера.",
+      "source": "07e4831da55825"
+    },
+    "return.city_return_4.ending_becomes_the_local_expert": {
+      "text": "Човекът, който наистина знае как стават нещата",
+      "source": "03ced97ced89b2"
+    },
+    "return.city_return_4.ending_becomes_the_local_expert_fail": {
+      "text": "За този финал е нужна още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "return.city_return_4.ending_city_with_open_eyes": {
+      "text": "Завръщане с едно наум",
+      "source": "0c0c166f120071"
+    },
+    "return.city_return_4.ending_opens_a_business_out_of_spite": {
+      "text": "От чист инат",
+      "source": "01dc58e171a4f1"
+    },
+    "return.city_return_4.ending_optimistic_return": {
+      "text": "Завръщането",
+      "source": "07a716d6dab9de"
+    },
+    "return.city_return_4.ending_reverse_culture_shock_wins": {
+      "text": "Резервирате полета обратно",
+      "source": "13cb4e30d6e056"
+    },
+    "return.city_return_4.text": {
+      "text": "Месец по-късно градът вече не Ви се струва чужд, което съвсем не означава, че животът в него е лесен. Решавате какво всъщност ще означава завръщането Ви.",
+      "source": "1fc12fb62ee0dc"
+    },
+    "return.city_return_event_1.text": {
+      "text": "Денят внася своя поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "return.city_return_event_1a.proceed": {
+      "text": "Запазете подпечатаната багажна разписка",
+      "source": "02102232d12e60"
+    },
+    "return.city_return_event_1a.text": {
+      "text": "Багажната разписка Ви прекарва през втора проверка за точно дванайсет секунди.",
+      "source": "0341fb12fb39f4"
+    },
+    "return.city_return_event_1b.proceed": {
+      "text": "Приемете набързо скалъпената декларация на служителя",
+      "source": "046b3467ee2bb4"
+    },
+    "return.city_return_event_1b.text": {
+      "text": "Смяната на дежурството връща целия разговор в началото, този път със столове и значително по-малко търпение.",
+      "source": "110325473fb86b"
+    },
+    "return.city_return_event_2.text": {
+      "text": "Предварително заложеното прекъсване пристига точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "return.city_return_event_2a.proceed": {
+      "text": "Срещнете се със стар колега на кафе",
+      "source": "05e951a8336584"
+    },
+    "return.city_return_event_2a.text": {
+      "text": "Колегата Ви си спомня кой е единственият служител в цялата сграда, който още отговаря на имейли.",
+      "source": "119648a9d3f5ac"
+    },
+    "return.city_return_event_2b.proceed": {
+      "text": "Проверете една възможност за по-евтин апартамент",
+      "source": "03d0df2d71d82d"
+    },
+    "return.city_return_event_2b.text": {
+      "text": "По-евтиният апартамент съществува; банята е по-скоро свободна интерпретация на идеята за баня.",
+      "source": "08550d2a7950a8"
+    },
+    "return.ending_becomes_the_local_expert.text": {
+      "text": "Човекът, който наистина знае как стават нещата\n\nРазчува се, че се оправяте и в двата свята. Приятелите Ви започват да Ви препращат документите на родителите си, въпросите на братовчедите си за визи и собствените си объркани чувства към заминаването. Неофициално се превръщате във външното министерство на квартала.",
+      "source": "022da86b3c0a0c"
+    },
+    "return.ending_becomes_the_new_elder.text": {
+      "text": "Човекът, който вече наистина отговаря на въпросите\n\nНякъде между поправката на кладенеца и посредничеството в спора за оградата се превръщате в човека, на когото селото звъни първо. Никой не е гласувал за това. Случва се въпреки всичко.",
+      "source": "0e277377f00bd8"
+    },
+    "return.ending_city_with_open_eyes.text": {
+      "text": "Завръщане с едно наум\n\nОставате, без да се преструвате, че градът е идеален или че животът в чужбина някога е бил съвсем такъв.",
+      "source": "12c79fcd413aaa"
+    },
+    "return.ending_commutes_between_two_lives.text": {
+      "text": "Живот с две табла за заминаващи\n\nТака и не избирате окончателно. Резервирате полети, хотелът държи стая в готовност, а накрая рецепционистката спира да пита кога заминавате — пита само от кой терминал.",
+      "source": "0e72d871ca4ba0"
+    },
+    "return.ending_exhausted_departure.text": {
+      "text": "Билет за връщане с отворена дата\n\nТръгвате без сили, но все пак запазвате ключа. Някои решения изискват разстояние, преди да се превърнат в отговори.",
+      "source": "14b3dac9a78c37"
+    },
+    "return.ending_home_again.text": {
+      "text": "Отново у дома\n\nВъпросите стават рутина, съветите — част от фона, а дори препоръката на механика се оказва полезна. Оставате.",
+      "source": "17e5a42211d301"
+    },
+    "return.ending_married_into_staying.text": {
+      "text": "Планът на леля Ви, изпълнен безупречно\n\n„Кафето с приятел на семейството“, което леля Ви е уредила, се оказва точно това, на което е приличало. Все още леко Ви дразни, че са Ви манипулирали. Но и оставате — в това няма съмнение.",
+      "source": "0962356cb187cf"
+    },
+    "return.ending_opens_a_business_out_of_spite.text": {
+      "text": "От чист инат\n\nОмръзнало Ви е да обяснявате защо „в чужбина просто е различно“, затова отваряте малък бизнес, посветен на едно: да върши нещо както трябва. Оцелява най-вече благодарение на славата си на единственото място в квартала, където вдигат телефона.",
+      "source": "0e9a7128250ee3"
+    },
+    "return.ending_optimistic_return.text": {
+      "text": "Обратно у дома\n\nИзграждате живот от стари улици и нови граници. Домът отново става глагол — бавно, със собствен ритъм.",
+      "source": "1108516f589d83"
+    },
+    "return.ending_rakia_diplomacy.text": {
+      "text": "Решено на ракия\n\nСпор за имотна граница, продължил три поколения, приключва над бутилка домашна ракия от съседа и карта, нарисувана на ръка — този път по общо съгласие.",
+      "source": "05f4ed7eb91447"
+    },
+    "return.ending_reverse_culture_shock_wins.text": {
+      "text": "Резервирате полет обратно\n\nСлед шест месеца осъзнавате, че Ви липсват дисциплината на опашките, оплакванията от времето и — необяснимо — обслужването на клиенти. Резервирате еднопосочен билет обратно и казвате на всички, че е временно.",
+      "source": "1ea99803994cda"
+    },
+    "return.ending_settled_in_the_village.text": {
+      "text": "Светлина в селото\n\nОставате. Покривът издържа, съседите чукат на вратата, а в тишината най-сетне има място и за Вас.",
+      "source": "0251bb63949376"
+    },
+    "return.ending_the_key_gets_lost.text": {
+      "text": "Апартаментът, който така и не стана Ваш\n\nЗагубвате ключа някъде между две летища и три часови зони. Никой повече не го споменава, което някак е по-лошо, отколкото ако го беше споменал.",
+      "source": "129c9567ab871f"
+    },
+    "return.ending_village_adopts_you_as_project.text": {
+      "text": "Цялото село ремонтира покрива Ви\n\nЗа Вас се разчува едно: „Върна се!“ До седмица половината село вече има мнение за покрива Ви, а една трета идва да го поправи — без да сте ги молили, срещу обяд и клюки.",
+      "source": "0d07f61e775d1c"
+    },
+    "return.ending_winter_defeats_you.text": {
+      "text": "Една зима стигна\n\nДървата свършват през февруари, пътят се заледява, а най-близкият работещ магазин е на четирийсет минути път с вериги на гумите. Тръгвате си тихо преди пролетта, без да обясните съвсем защо.",
+      "source": "01ddd81e2e8286"
+    },
+    "return.expat_returns.choice_accept_destiny": {
+      "text": "Приемете съдбата си и останете в града",
+      "source": "0e6d44d8797a52"
+    },
+    "return.expat_returns.choice_explain": {
+      "text": "Не обяснявайте нищо; поемете по пътя към селото",
+      "source": "1aa09f8f4ba729"
+    },
+    "return.expat_returns.choice_laugh": {
+      "text": "Посмейте се и резервирайте стая за още седмица",
+      "source": "1e819de5470f8f"
+    },
+    "return.expat_returns.choice_smile": {
+      "text": "Усмихнете се и опитайте отново в града",
+      "source": "00233e3ca90d06"
+    },
+    "return.expat_returns.text": {
+      "text": "След години в чужбина кацате на летище София с два куфара и теорията, че завръщането у дома ще е по-лесно от заминаването. Митницата, семейството и стоянката за таксита отвън вече са подготвили контрааргументи.",
+      "source": "0f000db58bd198"
+    },
+    "return.temporary_return_1.listen": {
+      "text": "Попитайте рецепционистката какво се е променило",
+      "source": "11aeb255fcfede"
+    },
+    "return.temporary_return_1.push": {
+      "text": "Настоявайте резервацията да остане строго временна",
+      "source": "03712b1c49df9a"
+    },
+    "return.temporary_return_1.text": {
+      "text": "Хотелската рецепционистка разпознава акцента Ви, мълчаливо си променя мнението за Вас към по-добро и пита — без лоши чувства — кога точно пак заминавате.",
+      "source": "02fa327bc89247"
+    },
+    "return.temporary_return_2.improvise": {
+      "text": "Вместо това отворете приложението на авиокомпанията",
+      "source": "0c427b88263503"
+    },
+    "return.temporary_return_2.prepare": {
+      "text": "Огледайте ключа от апартамента",
+      "source": "0d51267da76be1"
+    },
+    "return.temporary_return_2.text": {
+      "text": "Семейните обеди се разрастват, докато не погълнат всяко решение, което тихомълком сте отлагали в чужбина.",
+      "source": "076c247130ef19"
+    },
+    "return.temporary_return_3.favour": {
+      "text": "Поискайте услугата, която сте си заслужили",
+      "source": "117faca3fd4b17"
+    },
+    "return.temporary_return_3.favour_fail": {
+      "text": "Още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "return.temporary_return_3.steady": {
+      "text": "Използвайте онова, което подготвихте",
+      "source": "13e8862a2dd2e1"
+    },
+    "return.temporary_return_3.text": {
+      "text": "Във входящата Ви поща Ви чака отворен билет за връщане, а една леля невъзмутимо оставя до кафето Ви резервен ключ от апартамент, без да каже и дума.",
+      "source": "1f8aee1cf82e01"
+    },
+    "return.temporary_return_4.ending_commutes_between_two_lives": {
+      "text": "Живот между две табла за заминаващи",
+      "source": "0ef110050532b7"
+    },
+    "return.temporary_return_4.ending_commutes_between_two_lives_fail": {
+      "text": "За този финал е нужна повече подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "return.temporary_return_4.ending_exhausted_departure": {
+      "text": "Отвореният билет за връщане",
+      "source": "1d9c52ee9e2368"
+    },
+    "return.temporary_return_4.ending_home_again": {
+      "text": "Отново у дома",
+      "source": "02f447e05e58cf"
+    },
+    "return.temporary_return_4.ending_married_into_staying": {
+      "text": "Планът на една леля, изпълнен безупречно",
+      "source": "0da5e317a09b0f"
+    },
+    "return.temporary_return_4.ending_the_key_gets_lost": {
+      "text": "Апартаментът, в който така и не се нанесохте",
+      "source": "12f5c04be63139"
+    },
+    "return.temporary_return_4.text": {
+      "text": "Последната сутрин настъпва, без да изясни дали заминаването е провал, мъдрост или просто още един път към дома.",
+      "source": "04e0a54c628d75"
+    },
+    "return.temporary_return_event_1.text": {
+      "text": "Денят внася своя собствена поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "return.temporary_return_event_1a.proceed": {
+      "text": "Запишете обещанията на семейството",
+      "source": "0981045e9a60e4"
+    },
+    "return.temporary_return_event_1a.text": {
+      "text": "В стария хотелски регистър още стои фамилията Ви — от сватба през 1986 г.",
+      "source": "1cda76aeabe039"
+    },
+    "return.temporary_return_event_1b.proceed": {
+      "text": "Оставете обяда да реши как ще мине следобедът",
+      "source": "128bde8c140929"
+    },
+    "return.temporary_return_event_1b.text": {
+      "text": "Една конференция изпълва хотела и тихомълком Ви премества в стая над кухнята.",
+      "source": "0578bfc74ef7b9"
+    },
+    "return.temporary_return_event_2.text": {
+      "text": "Предварително заложено прекъсване се появява точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "return.temporary_return_event_2a.proceed": {
+      "text": "Разходете се из квартала на разсъмване",
+      "source": "104273a7ab8673"
+    },
+    "return.temporary_return_event_2a.text": {
+      "text": "Апартаментът е малък, слънчев и с правни усложнения само от обичайния, поносим вид.",
+      "source": "11691c839627f7"
+    },
+    "return.temporary_return_event_2b.proceed": {
+      "text": "Вземете такси до летището за последен път",
+      "source": "038ac1fa459acc"
+    },
+    "return.temporary_return_event_2b.text": {
+      "text": "Шофьорът на таксито Ви изнася пълна икономическа прогноза, преди още да стигнете до околовръстното.",
+      "source": "1c4f80b5425993"
+    },
+    "return.var_connections.label": {
+      "text": "Стари връзки",
+      "source": "15332919b2d1bc"
+    },
+    "return.var_preparation.label": {
+      "text": "Познаване на местните порядки",
+      "source": "05af87719934aa"
+    },
+    "return.var_pressure.label": {
+      "text": "Носталгия по дома",
+      "source": "1d8bcf68804e80"
+    },
+    "return.village_return_1.listen": {
+      "text": "Изслушайте цялата история на съседа",
+      "source": "128d5862aaa4ca"
+    },
+    "return.village_return_1.push": {
+      "text": "Започнете ремонта, преди някой да успее да Ви даде акъл",
+      "source": "0c042d0fe572cc"
+    },
+    "return.village_return_1.text": {
+      "text": "Къщата на село изглежда прекрасна от пътя, а отвътре Ви записва на спешен курс по ремонти. Съседът пристига преди тока — с куп мнения и фенерче.",
+      "source": "1cdc4b47644a19"
+    },
+    "return.village_return_2.improvise": {
+      "text": "Купете плочки и се надявайте на най-доброто",
+      "source": "0afc7d751b9492"
+    },
+    "return.village_return_2.prepare": {
+      "text": "Проверете нотариалните актове преди покрива",
+      "source": "1ab59e2ecf8a15"
+    },
+    "return.village_return_2.text": {
+      "text": "Кладенецът работи, покривът — горе-долу, а четирима роднини спорят с пълно гърло коя стена технически на кого принадлежи.",
+      "source": "1a0ff0646f499e"
+    },
+    "return.village_return_3.favour": {
+      "text": "Поискайте услуга в замяна",
+      "source": "117faca3fd4b17"
+    },
+    "return.village_return_3.favour_fail": {
+      "text": "Още никой не Ви дължи такава услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "return.village_return_3.steady": {
+      "text": "Използвайте онова, което подготвихте",
+      "source": "13e8862a2dd2e1"
+    },
+    "return.village_return_3.text": {
+      "text": "Разменяте цял ден разчистване на бурени срещу ръчно начертана карта на тръбите, имотните граници и няколко десетилетия стари вражди.",
+      "source": "15b4603ce842e3"
+    },
+    "return.village_return_4.ending_becomes_the_new_elder": {
+      "text": "Човекът, който вече наистина отговаря на въпросите",
+      "source": "0aecd0f22c34ed"
+    },
+    "return.village_return_4.ending_rakia_diplomacy": {
+      "text": "Уредено на по ракия",
+      "source": "1dc44bd02001c0"
+    },
+    "return.village_return_4.ending_settled_in_the_village": {
+      "text": "Светлина в селото",
+      "source": "0777134c5ddd30"
+    },
+    "return.village_return_4.ending_village_adopts_you_as_project": {
+      "text": "Цялото село ремонтира покрива Ви",
+      "source": "0c2ab162b4c64b"
+    },
+    "return.village_return_4.ending_village_adopts_you_as_project_fail": {
+      "text": "За този край е нужна повече подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "return.village_return_4.ending_winter_defeats_you": {
+      "text": "Една зима стигна",
+      "source": "0b552df39f59d9"
+    },
+    "return.village_return_4.text": {
+      "text": "Зимата показва истинското лице на селото. Тишината е щедра; разстоянието до буквално всичко — не.",
+      "source": "0c72ca64860cbf"
+    },
+    "return.village_return_event_1.text": {
+      "text": "Денят внася собствена поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "return.village_return_event_1a.proceed": {
+      "text": "Снимайте картата",
+      "source": "13755ffe901afc"
+    },
+    "return.village_return_event_1a.text": {
+      "text": "Картата разкрива спирателен кран, скрит под една слива и двайсет години окапали листа.",
+      "source": "1d67cce8659012"
+    },
+    "return.village_return_event_1b.proceed": {
+      "text": "Проследете тръбата, която звучи най-малко теоретично",
+      "source": "1cb74005cd4d97"
+    },
+    "return.village_return_event_1b.text": {
+      "text": "Първата тръба, която докоснете, се представя, като наводнява килера с неподправен ентусиазъм.",
+      "source": "17b45708614d39"
+    },
+    "return.village_return_event_2.text": {
+      "text": "Предварително посятото прекъсване пристига точно по разписание.",
+      "source": "0a70c9024f0f11"
+    },
+    "return.village_return_event_2a.proceed": {
+      "text": "Попитайте кой има трактор",
+      "source": "124cc73cc87fd8"
+    },
+    "return.village_return_event_2a.text": {
+      "text": "Собственикът на трактора пристига с въже, кафе и никакъв интерес към заплащане.",
+      "source": "0676b908860d24"
+    },
+    "return.village_return_event_2b.proceed": {
+      "text": "Изчакайте пътуващия магазин",
+      "source": "0b8aba1596e645"
+    },
+    "return.village_return_event_2b.text": {
+      "text": "Пътуващият магазин пропуска вторник, защото тук вторник тихомълком е станал сряда.",
+      "source": "100727b1f7e671"
+    }
+  }
+}
