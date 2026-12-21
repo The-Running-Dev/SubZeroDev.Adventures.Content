@@ -45,6 +45,26 @@ In progress. Concretely real:
   browser renders instead of 404ing. It is a content index, not a playable site — fetching the
   manifest and campaign JSON directly remains the supported path.
 
+## Translating
+
+`npm run translate` fills in the Bulgarian that is missing from the published campaigns:
+
+```powershell
+npm run translate -- --dry-run
+```
+
+```powershell
+npm run translate -- --campaign bulgaria-driving
+```
+
+Without `--campaign` it runs over every campaign in `manifest.json`. It needs a signed-in
+`codex` CLI, or `OPENAI_API_KEY` with `--backend openai`. Authored text in
+`translations/authored/` always wins and is never sent. Machine output goes to
+`translations/generated/` and is **unreviewed**. After editing
+`bulgaria-bureaucracy.bg.ts`, run `npm run export:authored`.
+
+Nothing under `translations/` is published: Adventures does not read it from this site yet.
+
 ## `site/`
 
 Not part of the publish pipeline. See [`site/README.md`](site/README.md) — it is a parked,

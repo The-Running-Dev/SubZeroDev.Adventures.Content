@@ -8,6 +8,22 @@ Append-only. Newest at the top. The rejected alternatives are the point — with
 
 ---
 
+### 2026-12-21 — `translate` lives here; its output is committed, not published
+
+Context: the script that fills in missing translations was in Adventures, one campaign per run,
+while the English it translates is owned and published here.
+Chosen: `scripts/translate.mjs` runs over the manifest's campaigns, with authored text in
+`translations/authored/` and machine text in `translations/generated/`. The two helpers it shared
+with Adventures (`textIdentity`, `checkPlaceholders`) are copied into `scripts/translation-lib.mjs`
+and pinned by a test. Nothing is added to the published artifact; how the text reaches Adventures
+is undecided.
+Rejected: publishing Adventures' translate package for about sixty lines (more release machinery
+than code); listing campaigns by globbing the root (it also holds package.json and tsconfig.json);
+publishing sidecars now (changes what the site publishes, and Adventures reads its own copies).
+Reversibility: cheap — no published file or contract changes.
+
+---
+
 ### 2026-08-12 — Pin `engine/` to squash-merge commits on `main`, never to feature-branch tips
 
 Context: `engine/` was pinned to `4d48583`, the pre-squash tip of GameEngine's W74 authoring-seam

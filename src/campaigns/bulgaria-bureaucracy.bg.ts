@@ -260,3 +260,9 @@ export function buildBulgariaBureaucracyCampaignBG(
 ): CommandResult<BuiltCampaign> {
   return buildAdventureCampaign(configBG, source);
 }
+
+/** The library card's Bulgarian, for the fields the built strings do not carry. */
+export const bulgariaBureaucracyCatalogBG = {
+  title: configBG.title,
+  description: configBG.description,
+};
