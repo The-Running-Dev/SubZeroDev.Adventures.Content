@@ -1,0 +1,135 @@
+{
+  "$comment": "Machine translation of bulgaria-bureaucracy 2.0.0 into bg by gpt-6-sol (codex). Not reviewed. Authored text in translations/authored/bulgaria-bureaucracy.bg.json wins.",
+  "origin": "machine",
+  "model": "gpt-6-sol",
+  "entries": {
+    "$catalog.contentNotice": {
+      "text": "Сатирично представяне на държавни учреждения, административни провали, шеги с намеци за подкупи и финансови ядове.",
+      "source": "135f3b500c2ffc"
+    },
+    "$catalog.duration": {
+      "text": "10–15 минути на маршрут",
+      "source": "126948cbe5f522"
+    },
+    "bureaucracy.achievement_archive_route_event_1a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_archive_route_event_1b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_archive_route_event_2a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_archive_route_event_2b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_registry_route_event_1a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_registry_route_event_1b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_registry_route_event_2a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_registry_route_event_2b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_supervisor_route_event_1a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_supervisor_route_event_1b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_supervisor_route_event_2a.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.achievement_supervisor_route_event_2b.description": {
+      "text": "Открийте допълнителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "bureaucracy.archive_route_3.favour": {
+      "text": "Възползвайте се от услугата, която Ви дължат",
+      "source": "117faca3fd4b17"
+    },
+    "bureaucracy.archive_route_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "bureaucracy.archive_route_3.steady": {
+      "text": "Използвайте подготвеното от Вас",
+      "source": "13e8862a2dd2e1"
+    },
+    "bureaucracy.archive_route_4.ending_became_the_archives_hero_fail": {
+      "text": "За този финал е нужна още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "bureaucracy.archive_route_event_1.text": {
+      "text": "Денят внася своя собствена поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "bureaucracy.archive_route_event_2.text": {
+      "text": "Заложеното прекъсване настъпва по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "bureaucracy.registry_route_3.favour": {
+      "text": "Възползвайте се от услугата, която Ви дължат",
+      "source": "117faca3fd4b17"
+    },
+    "bureaucracy.registry_route_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "bureaucracy.registry_route_3.steady": {
+      "text": "Използвайте това, което подготвихте",
+      "source": "13e8862a2dd2e1"
+    },
+    "bureaucracy.registry_route_4.ending_hired_a_professional_queuer_fail": {
+      "text": "Този край изисква още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "bureaucracy.registry_route_event_1.text": {
+      "text": "Денят внася и своята поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "bureaucracy.registry_route_event_2.text": {
+      "text": "Предварително заложено прекъсване настъпва по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "bureaucracy.supervisor_route_3.favour": {
+      "text": "Поискайте да Ви върнат услугата",
+      "source": "117faca3fd4b17"
+    },
+    "bureaucracy.supervisor_route_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "bureaucracy.supervisor_route_3.steady": {
+      "text": "Използвайте това, което подготвихте",
+      "source": "13e8862a2dd2e1"
+    },
+    "bureaucracy.supervisor_route_4.ending_promoted_to_the_committee_fail": {
+      "text": "Този край изисква още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "bureaucracy.supervisor_route_event_1.text": {
+      "text": "Денят внася и своята поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "bureaucracy.supervisor_route_event_2.text": {
+      "text": "Предварително заложено прекъсване настъпва по график.",
+      "source": "0a70c9024f0f11"
+    }
+  }
+}

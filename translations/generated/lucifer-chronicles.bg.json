@@ -1,0 +1,2167 @@
+{
+  "$comment": "Machine translation of lucifer-chronicles 2.0.0 into bg by gpt-6-sol (codex). Not reviewed. Authored text in translations/authored/lucifer-chronicles.bg.json wins.",
+  "origin": "machine",
+  "model": "gpt-6-sol",
+  "entries": {
+    "$catalog.contentNotice": {
+      "text": "Нецензурен език, религиозна сатира, истории за опасно шофиране и разпознаваема пародия.",
+      "source": "02691940520908"
+    },
+    "$catalog.description": {
+      "text": "Пиперлива космическа заявка до поддръжката, която минава през имоти, бумащина, коли, разрастващи се задачи за ИИ и Ада.",
+      "source": "0693851f5a38e7"
+    },
+    "$catalog.duration": {
+      "text": "35–50 мин",
+      "source": "0ded460c9e033a"
+    },
+    "$catalog.title": {
+      "text": "Хрониките на Луцифер: Българският инцидент",
+      "source": "13887f652bf3e0"
+    },
+    "lucifer.achievement_ahead_of_rubric.description": {
+      "text": "Преживейте един особено излишен инцидент.",
+      "source": "0658cb90b983f3"
+    },
+    "lucifer.achievement_ahead_of_rubric.name": {
+      "text": "Отвъд критериите",
+      "source": "1b2f83fa3d92b0"
+    },
+    "lucifer.achievement_ben_house_fix.description": {
+      "text": "Достигнете този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_ben_house_fix.name": {
+      "text": "Бен оправя къщата",
+      "source": "020c87c3992c3a"
+    },
+    "lucifer.achievement_ben_the_builder.description": {
+      "text": "Достигнете този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_ben_the_builder.name": {
+      "text": "Бен Строителя",
+      "source": "1b4876dbae6a94"
+    },
+    "lucifer.achievement_ben_the_bureaucrat.description": {
+      "text": "Достигнете този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_ben_the_bureaucrat.name": {
+      "text": "Бен Бюрократа",
+      "source": "0bf0e9fe1cb708"
+    },
+    "lucifer.achievement_ben_the_escapist.description": {
+      "text": "Достигнете този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_ben_the_escapist.name": {
+      "text": "Бен Беглеца",
+      "source": "10b1541d4a4d11"
+    },
+    "lucifer.achievement_ben_the_observer.description": {
+      "text": "Достигнете този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_ben_the_observer.name": {
+      "text": "Бен Наблюдателя",
+      "source": "066119333a3b29"
+    },
+    "lucifer.achievement_coffee_still_warm.description": {
+      "text": "Преживейте един особено излишен инцидент.",
+      "source": "0658cb90b983f3"
+    },
+    "lucifer.achievement_coffee_still_warm.name": {
+      "text": "Кафето е още топло",
+      "source": "0930f3f7a219cf"
+    },
+    "lucifer.achievement_cosmic_customer_support.description": {
+      "text": "Преживейте един особено излишен инцидент.",
+      "source": "0658cb90b983f3"
+    },
+    "lucifer.achievement_cosmic_customer_support.name": {
+      "text": "Космическо обслужване на клиенти",
+      "source": "1a40bf8c10db32"
+    },
+    "lucifer.achievement_fatal_invoice.description": {
+      "text": "Преживейте един особено излишен инцидент.",
+      "source": "0658cb90b983f3"
+    },
+    "lucifer.achievement_fatal_invoice.name": {
+      "text": "Смъртоносна фактура",
+      "source": "1ac67cbe490d59"
+    },
+    "lucifer.achievement_forty_four_work_units.description": {
+      "text": "Преживейте един особено излишен инцидент.",
+      "source": "0658cb90b983f3"
+    },
+    "lucifer.achievement_forty_four_work_units.name": {
+      "text": "Четирийсет и четири работни единици",
+      "source": "1642711edc8903"
+    },
+    "lucifer.achievement_hands_were_problem.description": {
+      "text": "Преживейте един особено ненужен инцидент.",
+      "source": "0658cb90b983f3"
+    },
+    "lucifer.achievement_hands_were_problem.name": {
+      "text": "ръцете бяха проблемът",
+      "source": "0b7c56749a707a"
+    },
+    "lucifer.achievement_lucifer_invites_ben.description": {
+      "text": "Стигнете до този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_lucifer_invites_ben.name": {
+      "text": "Луцифер кани Бен",
+      "source": "130d36f31fe650"
+    },
+    "lucifer.achievement_lucifer_one_question.description": {
+      "text": "Стигнете до този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_lucifer_one_question.name": {
+      "text": "Луцифер: един въпрос",
+      "source": "1c5a33936eb00f"
+    },
+    "lucifer.achievement_lucifer_support_manager.description": {
+      "text": "Стигнете до този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_lucifer_support_manager.name": {
+      "text": "Луцифер, мениджър по поддръжката",
+      "source": "1145c5ba48ca4e"
+    },
+    "lucifer.achievement_lucifer_the_entertainer.description": {
+      "text": "Стигнете до този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_lucifer_the_entertainer.name": {
+      "text": "Луцифер, шоуменът",
+      "source": "1e97bcf5089c1e"
+    },
+    "lucifer.achievement_lucifer_the_stoic.description": {
+      "text": "Стигнете до този финал.",
+      "source": "179d3e1e4b5fe0"
+    },
+    "lucifer.achievement_lucifer_the_stoic.name": {
+      "text": "Луцифер, стоикът",
+      "source": "0a716ec2e8101a"
+    },
+    "lucifer.achievement_room_fourteen.description": {
+      "text": "Преживейте един особено ненужен инцидент.",
+      "source": "0658cb90b983f3"
+    },
+    "lucifer.achievement_room_fourteen.name": {
+      "text": "стая четиринайсет",
+      "source": "01b56ed3dc8755"
+    },
+    "lucifer.achievement_tomato_title_deed.description": {
+      "text": "Преживейте един особено ненужен инцидент.",
+      "source": "0658cb90b983f3"
+    },
+    "lucifer.achievement_tomato_title_deed.name": {
+      "text": "нотариален акт за домат",
+      "source": "17529fd9972818"
+    },
+    "lucifer.ben_detour_coffee.return": {
+      "text": "Върнете се към случая, след като отбележите тази подробност",
+      "source": "0cbd21b3b547dd"
+    },
+    "lucifer.ben_detour_coffee.text": {
+      "text": "Кафето пристига, а под чинийката има стар ключ от апартамент.",
+      "source": "0b30ea28474198"
+    },
+    "lucifer.ben_detour_fly.return": {
+      "text": "Върнете се към случая, след като отбележите тази подробност",
+      "source": "0cbd21b3b547dd"
+    },
+    "lucifer.ben_detour_fly.text": {
+      "text": "Една муха каца върху нотариалния акт и отказва да посочи кой подпис подкрепя.",
+      "source": "1ea64e26d45829"
+    },
+    "lucifer.ben_ending_house_fix.text": {
+      "text": "Човекът, който просто искаше да поправи една къща\n\nПокривът държи. Този скромен факт обезсилва целия космически апарат.",
+      "source": "10351034cd2fbf"
+    },
+    "lucifer.ben_ending_the_builder.text": {
+      "text": "Строителят\n\nЕдин набързо зададен въпрос се превръща в двигател, сайт и цял куп творби, които отговарят на по-добри въпроси.",
+      "source": "11acc314082eb5"
+    },
+    "lucifer.ben_ending_the_bureaucrat.text": {
+      "text": "Бюрократът\n\nОвладявате формулярите, без да им позволявате да Ви определят.",
+      "source": "064fe52337abae"
+    },
+    "lucifer.ben_ending_the_escapist.text": {
+      "text": "Беглецът\n\nОставяте опашката, къщата и метафизиката отворени в друг раздел.",
+      "source": "01c881e617380b"
+    },
+    "lucifer.ben_ending_the_observer.text": {
+      "text": "Наблюдателят\n\nПреставате да настоявате всяка нелепост да се превърне в поука и най-сетне виждате цялата шега.",
+      "source": "1da57789082e5e"
+    },
+    "lucifer.ben_final_choice.text": {
+      "text": "Историята пита какво всъщност сте постигнали. Това е доста агресивен въпрос.",
+      "source": "09c3844ad56506"
+    },
+    "lucifer.ben_hell_1_absurd.text": {
+      "text": "Служителят на рецепцията подпечатва нещо с настървение.",
+      "source": "1a76f4eabfdd2b"
+    },
+    "lucifer.ben_hell_1_literal.text": {
+      "text": "Той отдавна чака българина.",
+      "source": "0117b4fdcd1f1b"
+    },
+    "lucifer.ben_hell_1.absurd": {
+      "text": "Потърсете отдел „Обслужване на клиенти“",
+      "source": "124ba0a78c7aaf"
+    },
+    "lucifer.ben_hell_1.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_hell_1.literal": {
+      "text": "Поискайте да говорите с Луцифер",
+      "source": "165ef9f1d5e02f"
+    },
+    "lucifer.ben_hell_1.observe": {
+      "text": "Забележете една подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_hell_1.text": {
+      "text": "В три сутринта безсънието прераства в пълномащабен философски дебат в Ада.",
+      "source": "048422d7f5ce4e"
+    },
+    "lucifer.ben_hell_2_absurd.text": {
+      "text": "Бог се появява, видимо развеселен.",
+      "source": "058ac6ae3e7594"
+    },
+    "lucifer.ben_hell_2_literal.text": {
+      "text": "За похвално кратко време той съжалява, че е попитал.",
+      "source": "10fcac37fc269c"
+    },
+    "lucifer.ben_hell_2.absurd": {
+      "text": "Обвинете човечеството",
+      "source": "0e9f7607c7bdef"
+    },
+    "lucifer.ben_hell_2.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_hell_2.literal": {
+      "text": "Обяснете честно",
+      "source": "1ac0e161a92812"
+    },
+    "lucifer.ben_hell_2.observe": {
+      "text": "Забележете една подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_hell_2.text": {
+      "text": "Луцифер пита защо продължавате да се наричате Луцифер в интернет.",
+      "source": "19c15bff74c605"
+    },
+    "lucifer.ben_hell_3_absurd.text": {
+      "text": "Агентът не може да обработи напускането.",
+      "source": "1c0e7693d6aef0"
+    },
+    "lucifer.ben_hell_3_literal.text": {
+      "text": "Луцифер казва, че никой не е канил символиката.",
+      "source": "0ddd14adbbfb7f"
+    },
+    "lucifer.ben_hell_3.absurd": {
+      "text": "Тръгнете си по-рано",
+      "source": "0ccf3b5fd1b4de"
+    },
+    "lucifer.ben_hell_3.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_hell_3.literal": {
+      "text": "Обсъдете символиката",
+      "source": "0fb2ac84565f37"
+    },
+    "lucifer.ben_hell_3.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_hell_3.text": {
+      "text": "Алън Уотс налива чай. Нео отказва мисия. Един Агент отваря тикет, който не може да бъде категоризиран.",
+      "source": "1f1df4ea9ab3fa"
+    },
+    "lucifer.ben_hell_4_absurd.text": {
+      "text": "Вселената не се трогва.",
+      "source": "121608e32d6186"
+    },
+    "lucifer.ben_hell_4_literal.text": {
+      "text": "Бог ъпгрейдва шегата.",
+      "source": "042f65d3e0d6a4"
+    },
+    "lucifer.ben_hell_4.absurd": {
+      "text": "Приемете допускането",
+      "source": "1b8c84b00e4918"
+    },
+    "lucifer.ben_hell_4.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_hell_4.literal": {
+      "text": "Възразете по философски",
+      "source": "07f609b496b553"
+    },
+    "lucifer.ben_hell_4.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_hell_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_hell_4.text": {
+      "text": "Бог обяснява, че човечеството може да е било създадено главно за комичен ефект.",
+      "source": "1bb2840d84b56c"
+    },
+    "lucifer.ben_hell_5_absurd.text": {
+      "text": "Абсурдът одобрява веднага.",
+      "source": "18c093b715f517"
+    },
+    "lucifer.ben_hell_5_literal.text": {
+      "text": "Развръзката разглежда искането.",
+      "source": "07287b8434e644"
+    },
+    "lucifer.ben_hell_5.absurd": {
+      "text": "Изберете абсурда",
+      "source": "1a228e523615af"
+    },
+    "lucifer.ben_hell_5.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_hell_5.literal": {
+      "text": "Изберете развръзка",
+      "source": "01c1726af361e8"
+    },
+    "lucifer.ben_hell_5.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_hell_5.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_hell_5.text": {
+      "text": "Последният въпрос е дали сте поправили къщата, измъкнали сте се от службата или просто сте направили историята по-интересна.",
+      "source": "167ecbe67febd2"
+    },
+    "lucifer.ben_house_fix.label": {
+      "text": "Човекът, който просто искаше да поправи къща",
+      "source": "10e020066e95ef"
+    },
+    "lucifer.ben_municipality_1_absurd.text": {
+      "text": "На другия вход има бележка с още по-официален тон.",
+      "source": "0fd1d72cdde567"
+    },
+    "lucifer.ben_municipality_1_literal.text": {
+      "text": "Времето тече с административен ентусиазъм.",
+      "source": "0334e234d3573c"
+    },
+    "lucifer.ben_municipality_1.absurd": {
+      "text": "Опитайте през друг вход",
+      "source": "1c6233e938d618"
+    },
+    "lucifer.ben_municipality_1.escalate": {
+      "text": "Отнесете въпроса до по-висша инстанция по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_municipality_1.literal": {
+      "text": "Изчакайте",
+      "source": "11d951989951e9"
+    },
+    "lucifer.ben_municipality_1.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_municipality_1.text": {
+      "text": "В 08:03 бележка съобщава, че службата е затворена за съвещание до 11:30.",
+      "source": "1f07e2f8888352"
+    },
+    "lucifer.ben_municipality_2_absurd.text": {
+      "text": "Стая 14 е възхитена да се запознае с Вас.",
+      "source": "1caf2ed31f16bb"
+    },
+    "lucifer.ben_municipality_2_literal.text": {
+      "text": "Съдбата подпечатва дубликат.",
+      "source": "07408e61da4a16"
+    },
+    "lucifer.ben_municipality_2.absurd": {
+      "text": "Попитайте за друг кабинет",
+      "source": "1eab0a2d5fc04b"
+    },
+    "lucifer.ben_municipality_2.escalate": {
+      "text": "Отнесете въпроса до по-висша инстанция по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_municipality_2.literal": {
+      "text": "Примирете се със съдбата",
+      "source": "09f7f9addfccd2"
+    },
+    "lucifer.ben_municipality_2.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_municipality_2.text": {
+      "text": "Служителят преглежда всички документи, усмихва се и забелязва, че един вече е с изтекъл срок.",
+      "source": "1c77d8daa855f9"
+    },
+    "lucifer.ben_municipality_3_absurd.text": {
+      "text": "Началникът временно е в стая 14.",
+      "source": "11fd5362dd3ae5"
+    },
+    "lucifer.ben_municipality_3_literal.text": {
+      "text": "Цикълът продължава с безупречен професионализъм.",
+      "source": "070e77f8901577"
+    },
+    "lucifer.ben_municipality_3.absurd": {
+      "text": "Поискайте да говорите с началник",
+      "source": "01842974f2303a"
+    },
+    "lucifer.ben_municipality_3.escalate": {
+      "text": "Отнесете въпроса до по-висша инстанция по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_municipality_3.literal": {
+      "text": "Продължете цикъла",
+      "source": "0fb643619f8982"
+    },
+    "lucifer.ben_municipality_3.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_municipality_3.text": {
+      "text": "Стая 14 Ви праща в стая 6. Стая 6 Ви праща в стая 14.",
+      "source": "167c88c532b792"
+    },
+    "lucifer.ben_municipality_4_absurd.text": {
+      "text": "Охранителят се възхищава на оптимизма Ви.",
+      "source": "15b8d00331f651"
+    },
+    "lucifer.ben_municipality_4_literal.text": {
+      "text": "Кафето знае повече от регистратурата.",
+      "source": "0ebdc7a26333e8"
+    },
+    "lucifer.ben_municipality_4.absurd": {
+      "text": "Задавайте въпроси",
+      "source": "084f959ea73770"
+    },
+    "lucifer.ben_municipality_4.escalate": {
+      "text": "Ескалирайте въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_municipality_4.literal": {
+      "text": "Вземете си кафе",
+      "source": "109755d67727cb"
+    },
+    "lucifer.ben_municipality_4.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_municipality_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_municipality_4.text": {
+      "text": "Охранителят Ви препоръчва кафе, братовчеда на кмета и да не задавате въпроси — в този ред.",
+      "source": "0ec3803a27e444"
+    },
+    "lucifer.ben_municipality_5_absurd.text": {
+      "text": "Луцифер получава талон с тринайсет приложения.",
+      "source": "1dbfdfafa4ba35"
+    },
+    "lucifer.ben_municipality_5_literal.text": {
+      "text": "Окончателният формуляр изисква предишния окончателен формуляр.",
+      "source": "19bad53c8f913b"
+    },
+    "lucifer.ben_municipality_5.absurd": {
+      "text": "Ескалирайте въпроса до космическо ниво",
+      "source": "068025ba42b2cc"
+    },
+    "lucifer.ben_municipality_5.escalate": {
+      "text": "Ескалирайте въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_municipality_5.literal": {
+      "text": "Подайте последния формуляр",
+      "source": "011b383df03041"
+    },
+    "lucifer.ben_municipality_5.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_municipality_5.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_municipality_5.text": {
+      "text": "Документите Ви вече имат достатъчно печати, за да минат за малка религия.",
+      "source": "1c4308e9831158"
+    },
+    "lucifer.ben_permission_1_absurd.text": {
+      "text": "Доматите изглеждат самодоволни.",
+      "source": "1ab6d218e49088"
+    },
+    "lucifer.ben_permission_1_literal.text": {
+      "text": "Документите се намират в три служби и в нито една не си съвпадат.",
+      "source": "17226dfe76da4c"
+    },
+    "lucifer.ben_permission_1.absurd": {
+      "text": "Приемете доматеното право",
+      "source": "085d8de5a7f190"
+    },
+    "lucifer.ben_permission_1.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_permission_1.literal": {
+      "text": "Поискайте кадастралните документи",
+      "source": "11ae36ee0f6f85"
+    },
+    "lucifer.ben_permission_1.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_permission_1.text": {
+      "text": "Леля Ви обяснява, че всичко е нейно, защото се грижи за доматите от 1998 г.",
+      "source": "12ec0763912cf8"
+    },
+    "lucifer.ben_permission_2_absurd.text": {
+      "text": "Някой си спомня за оградата.",
+      "source": "096795a2f167fe"
+    },
+    "lucifer.ben_permission_2_literal.text": {
+      "text": "Мълчанието Ви се тълкува като враждебна правна позиция.",
+      "source": "1a56b1821ca3d4"
+    },
+    "lucifer.ben_permission_2.absurd": {
+      "text": "Сменете темата",
+      "source": "177e7110fbfffb"
+    },
+    "lucifer.ben_permission_2.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_permission_2.literal": {
+      "text": "Замълчете",
+      "source": "03643858ce5b16"
+    },
+    "lucifer.ben_permission_2.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_permission_2.text": {
+      "text": "Семейната среща започва мирно и стига до 1994 г. за по-малко от дванайсет минути.",
+      "source": "1586312a2721b8"
+    },
+    "lucifer.ben_permission_3_absurd.text": {
+      "text": "Усещанията пораждат същия спор, само че по-бързо.",
+      "source": "187f54c78d6724"
+    },
+    "lucifer.ben_permission_3_literal.text": {
+      "text": "Ролетката е обвинена в пристрастност.",
+      "source": "06c97cc862b76b"
+    },
+    "lucifer.ben_permission_3.absurd": {
+      "text": "Разчитайте на вайба",
+      "source": "101c3c0f95fbbc"
+    },
+    "lucifer.ben_permission_3.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_permission_3.literal": {
+      "text": "Използвайте ролетка",
+      "source": "1c81676ac36faf"
+    },
+    "lucifer.ben_permission_3.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_permission_3.text": {
+      "text": "Спорната ограда я мерят трима души, всеки със собствена представа за метър.",
+      "source": "111c5f8e98158c"
+    },
+    "lucifer.ben_permission_4_absurd.text": {
+      "text": "Предлагат да се създаде нова комисия.",
+      "source": "02537dd04d52fc"
+    },
+    "lucifer.ben_permission_4_literal.text": {
+      "text": "Ключът е в чекмедже, което не принадлежи на никого.",
+      "source": "0d868b49eeb3e4"
+    },
+    "lucifer.ben_permission_4.absurd": {
+      "text": "Попитайте кой е разрешил да се сложи ключалката",
+      "source": "1810b20e77f6df"
+    },
+    "lucifer.ben_permission_4.escalate": {
+      "text": "Ескалирайте въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_permission_4.literal": {
+      "text": "Намерете ключа",
+      "source": "1084d6ca67f950"
+    },
+    "lucifer.ben_permission_4.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_permission_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_permission_4.text": {
+      "text": "Заключена порта Ви изправя пред избор между спазването на процедурата и незабавното съжаление.",
+      "source": "020950870ba7a4"
+    },
+    "lucifer.ben_permission_5_absurd.text": {
+      "text": "Луцифер ръкопляска от един облак.",
+      "source": "104c64ae872425"
+    },
+    "lucifer.ben_permission_5_literal.text": {
+      "text": "Доказателствата не въодушевяват никого.",
+      "source": "1702dbb6674f29"
+    },
+    "lucifer.ben_permission_5.absurd": {
+      "text": "Представете го драматично",
+      "source": "00c5dcdc29e306"
+    },
+    "lucifer.ben_permission_5.escalate": {
+      "text": "Ескалирайте въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_permission_5.literal": {
+      "text": "Представете го деликатно",
+      "source": "140b8c21cff982"
+    },
+    "lucifer.ben_permission_5.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_permission_5.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_permission_5.text": {
+      "text": "Най-сетне се сдобивате с документи, доказващи факт, който всички знаеха още вчера.",
+      "source": "13557878ff2dce"
+    },
+    "lucifer.ben_question_1_absurd.text": {
+      "text": "В стаята се появява двигател за игри.",
+      "source": "196f81dd54b7bf"
+    },
+    "lucifer.ben_question_1_literal.text": {
+      "text": "Отговорът съдържа архитектура.",
+      "source": "191eacaa91f97a"
+    },
+    "lucifer.ben_question_1.absurd": {
+      "text": "Задайте още един въпрос",
+      "source": "0dbcb26a1f3934"
+    },
+    "lucifer.ben_question_1.escalate": {
+      "text": "Ескалирайте въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_question_1.literal": {
+      "text": "Прочетете отговора",
+      "source": "0652174771ce7f"
+    },
+    "lucifer.ben_question_1.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_question_1.text": {
+      "text": "За да решите проблема с формуляра, задавате на един ИИ невинен въпрос за „Джоунс в бързата лента“.",
+      "source": "09fd2a6f04cfcd"
+    },
+    "lucifer.ben_question_2_absurd.text": {
+      "text": "Луцифер пише „разбира се“ в полето на страницата.",
+      "source": "0a34bdb99b889b"
+    },
+    "lucifer.ben_question_2_literal.text": {
+      "text": "Границата се превръща в пътна карта.",
+      "source": "19b1e9fda0ff1c"
+    },
+    "lucifer.ben_question_2.absurd": {
+      "text": "Изградете MCP сървъра",
+      "source": "0e266b8e784569"
+    },
+    "lucifer.ben_question_2.escalate": {
+      "text": "Ескалирайте по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_question_2.literal": {
+      "text": "Поставете граница",
+      "source": "0f26f7f61c56dc"
+    },
+    "lucifer.ben_question_2.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_question_2.text": {
+      "text": "Двигателят се нуждае от документация. Документацията се нуждае от сайт. Сайтът се нуждае от система за публикуване.",
+      "source": "0301dd9f4ab149"
+    },
+    "lucifer.ben_question_3_absurd.text": {
+      "text": "Това не вдъхва увереност на никого.",
+      "source": "1a7522bfa9dd69"
+    },
+    "lucifer.ben_question_3_literal.text": {
+      "text": "Планът се сдобива с работни единици.",
+      "source": "124645404288a7"
+    },
+    "lucifer.ben_question_3.absurd": {
+      "text": "Кажете, че Ви се е сторило очевидно",
+      "source": "0285e14d369a3b"
+    },
+    "lucifer.ben_question_3.escalate": {
+      "text": "Ескалирайте по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_question_3.literal": {
+      "text": "Съставете план",
+      "source": "1dd5601211052e"
+    },
+    "lucifer.ben_question_3.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_question_3.text": {
+      "text": "Някой Ви пита дали имате план. Поглеждате стрелките, контейнерите, агентите и блоговете.",
+      "source": "0d2726dc6875f0"
+    },
+    "lucifer.ben_question_4_absurd.text": {
+      "text": "Историята се превръща в още едни входни данни.",
+      "source": "1661ca80ad2bf5"
+    },
+    "lucifer.ben_question_4_literal.text": {
+      "text": "Лаптопът отваря нов тикет.",
+      "source": "1745fb764ae449"
+    },
+    "lucifer.ben_question_4.absurd": {
+      "text": "Публикувайте историята",
+      "source": "0a4c16f4dc88c6"
+    },
+    "lucifer.ben_question_4.escalate": {
+      "text": "Повдигнете въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_question_4.literal": {
+      "text": "Затворете лаптопа",
+      "source": "09ff415a255ebf"
+    },
+    "lucifer.ben_question_4.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_question_4.remember": {
+      "text": "Използвайте наученото по-рано от тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_question_4.text": {
+      "text": "Четирийсет и четири работни единици по-късно първоначалният въпрос още си стои там с невинно изражение.",
+      "source": "07caf3e10adb31"
+    },
+    "lucifer.ben_question_5_absurd.text": {
+      "text": "Кафето още не е изстинало.",
+      "source": "1be873da3a9c92"
+    },
+    "lucifer.ben_question_5_literal.text": {
+      "text": "Одобрението влиза в среща.",
+      "source": "0b7e1505c25b7f"
+    },
+    "lucifer.ben_question_5.absurd": {
+      "text": "Продължете",
+      "source": "1ea263ca505520"
+    },
+    "lucifer.ben_question_5.escalate": {
+      "text": "Повдигнете въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_question_5.literal": {
+      "text": "Изчакайте одобрение",
+      "source": "0df4bca4e0a48d"
+    },
+    "lucifer.ben_question_5.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_question_5.remember": {
+      "text": "Използвайте наученото по-рано от тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_question_5.text": {
+      "text": "Бъдещото Ви аз е уведомено. Бъдещото Ви аз не е отговорило.",
+      "source": "0bc4585291ecc9"
+    },
+    "lucifer.ben_question_6_absurd.text": {
+      "text": "Някъде един Агент започва да се поти.",
+      "source": "03031256643ccc"
+    },
+    "lucifer.ben_question_6_literal.text": {
+      "text": "Категорията подава жалба.",
+      "source": "1194b6d252dc4f"
+    },
+    "lucifer.ben_question_6.absurd": {
+      "text": "Отхвърлете категоризацията",
+      "source": "05549c73af2d08"
+    },
+    "lucifer.ben_question_6.escalate": {
+      "text": "Повдигнете въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_question_6.literal": {
+      "text": "Все пак изберете един вариант",
+      "source": "194f52d0543fb1"
+    },
+    "lucifer.ben_question_6.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_question_6.remember": {
+      "text": "Използвайте наученото по-рано от тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_question_6.text": {
+      "text": "Системата Ви моли да посочите категория за проекта. Всички налични категории са очевидно неподходящи.",
+      "source": "15776e17684b48"
+    },
+    "lucifer.ben_return_1_absurd.text": {
+      "text": "Някъде Луцифер отваря бележник.",
+      "source": "183cd9114afdc5"
+    },
+    "lucifer.ben_return_1_literal.text": {
+      "text": "Списъкът веднага се сдобива с роднини.",
+      "source": "0495e09abb0f83"
+    },
+    "lucifer.ben_return_1.absurd": {
+      "text": "Кажете „е, защо пък не?“",
+      "source": "1efbc4c7da0410"
+    },
+    "lucifer.ben_return_1.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_return_1.literal": {
+      "text": "Съставете разумен списък",
+      "source": "036e8a14304ca1"
+    },
+    "lucifer.ben_return_1.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_return_1.text": {
+      "text": "Връщате се в България с намерението да ремонтирате една къща. Предвиждате две седмици. Реалността е отворила нов тикет.",
+      "source": "00a6c74e811ddc"
+    },
+    "lucifer.ben_return_2_absurd.text": {
+      "text": "Препоръката придобива все повече самочувствие.",
+      "source": "048d943d0f74bf"
+    },
+    "lucifer.ben_return_2_literal.text": {
+      "text": "Той Ви обяснява собствения Ви живот. Неправилно.",
+      "source": "10d9608a1018d5"
+    },
+    "lucifer.ben_return_2.absurd": {
+      "text": "Засмейте се",
+      "source": "16f82f0dae5d10"
+    },
+    "lucifer.ben_return_2.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_return_2.literal": {
+      "text": "Обяснете внимателно",
+      "source": "0d3b8c55d4bfe6"
+    },
+    "lucifer.ben_return_2.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_return_2.text": {
+      "text": "На портата съсед Ви пита защо сте се върнали и Ви препоръчва по-евтин автомонтьор, преди да успеете да отговорите.",
+      "source": "0c99b7f244fed5"
+    },
+    "lucifer.ben_return_3_absurd.text": {
+      "text": "Доматите отказват да свидетелстват.",
+      "source": "16fef5ffc9a101"
+    },
+    "lucifer.ben_return_3_literal.text": {
+      "text": "От едно чекмедже излизат документи и паяк със собствено мнение.",
+      "source": "06cd0bd3f2ea30"
+    },
+    "lucifer.ben_return_3.absurd": {
+      "text": "Попитайте доматите",
+      "source": "17aaa2eaf22d67"
+    },
+    "lucifer.ben_return_3.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_return_3.literal": {
+      "text": "Потърсете документи",
+      "source": "1ebbe10b1bd0af"
+    },
+    "lucifer.ben_return_3.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_return_3.text": {
+      "text": "Къщата е тиха, красива и очевидно е съсобственост на всеки, който някога е докосвал домат.",
+      "source": "00302e3551b5a2"
+    },
+    "lucifer.ben_return_4_absurd.text": {
+      "text": "Гравитацията също не е искала разрешение.",
+      "source": "0abc2b75d808f2"
+    },
+    "lucifer.ben_return_4_literal.text": {
+      "text": "Вселената остава непроменена.",
+      "source": "0bef04f739a2d4"
+    },
+    "lucifer.ben_return_4.absurd": {
+      "text": "Препратете го на гравитацията",
+      "source": "0d4dab8bb72777"
+    },
+    "lucifer.ben_return_4.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_return_4.literal": {
+      "text": "Благодарете им с делови тон",
+      "source": "1bcf72ed7aaa79"
+    },
+    "lucifer.ben_return_4.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_return_4.remember": {
+      "text": "Използвайте това, на което историята Ви научи по-рано",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_return_4.text": {
+      "text": "Пристига имейл, с който Ви дават разрешение да живеете точно там, където сте живели досега.",
+      "source": "03003a2c1f15db"
+    },
+    "lucifer.ben_return_5_absurd.text": {
+      "text": "Той казва, че техническата поддръжка е в течение.",
+      "source": "1fef6783f53c40"
+    },
+    "lucifer.ben_return_5_literal.text": {
+      "text": "Адвокатът казва „зависи“ с увереността на човек, защитил докторат.",
+      "source": "1dc68d9a234f11"
+    },
+    "lucifer.ben_return_5.absurd": {
+      "text": "Обадете се на Луцифер",
+      "source": "1fd2418b808848"
+    },
+    "lucifer.ben_return_5.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_return_5.literal": {
+      "text": "Обадете се на адвокат",
+      "source": "0edced21a2cf5a"
+    },
+    "lucifer.ben_return_5.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_return_5.remember": {
+      "text": "Използвайте това, на което историята Ви научи по-рано",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_return_5.text": {
+      "text": "Чудите се дали това е спор за собственост, или просто много дълъг виц с нотариални актове.",
+      "source": "16311744ccc080"
+    },
+    "lucifer.ben_road_1_absurd.text": {
+      "text": "Непознат човек открива, че това явно е агресия.",
+      "source": "0e1afca879d951"
+    },
+    "lucifer.ben_road_1_literal.text": {
+      "text": "Търпението Ви става видимо за цялата улица.",
+      "source": "1f387bcfb679b4"
+    },
+    "lucifer.ben_road_1.absurd": {
+      "text": "Вдигнете ръце",
+      "source": "072dfe6537ea30"
+    },
+    "lucifer.ben_road_1.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_road_1.literal": {
+      "text": "Изчакайте търпеливо",
+      "source": "11a32fc23b9846"
+    },
+    "lucifer.ben_road_1.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_road_1.text": {
+      "text": "Черно BMW препречва лентата Ви. После зад него паркира бус, с което нещата изобщо не се подобряват.",
+      "source": "1d61ab92b771b9"
+    },
+    "lucifer.ben_road_2_absurd.text": {
+      "text": "Оказва се по-малко дипломатично, но по-честно.",
+      "source": "17dcc38bd34ed5"
+    },
+    "lucifer.ben_road_2_literal.text": {
+      "text": "Той така или иначе долавя презрение.",
+      "source": "1cdc5084d697a4"
+    },
+    "lucifer.ben_road_2.absurd": {
+      "text": "Започнете да се смеете",
+      "source": "1cf5fe9fb8c2d8"
+    },
+    "lucifer.ben_road_2.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_road_2.literal": {
+      "text": "Кажете „не“",
+      "source": "1c4d40e7b0ed2b"
+    },
+    "lucifer.ben_road_2.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_road_2.text": {
+      "text": "Шофьорът Ви пита дали ситуацията Ви се струва смешна.",
+      "source": "0904b939088515"
+    },
+    "lucifer.ben_road_3_absurd.text": {
+      "text": "Предупредителната лампичка става част от озвучителната система.",
+      "source": "0b0699a42763d9"
+    },
+    "lucifer.ben_road_3_literal.text": {
+      "text": "Той казва, че си е било така.",
+      "source": "0e653fb49d7c5e"
+    },
+    "lucifer.ben_road_3.absurd": {
+      "text": "Усилете музиката",
+      "source": "07fb8872f9a7b5"
+    },
+    "lucifer.ben_road_3.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_road_3.literal": {
+      "text": "Попитайте автомонтьора",
+      "source": "0b3e9b5f7a6b0a"
+    },
+    "lucifer.ben_road_3.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_road_3.text": {
+      "text": "Таблото на собствената Ви кола светва пет минути след прегледа.",
+      "source": "14ade30b557c8c"
+    },
+    "lucifer.ben_road_4_absurd.text": {
+      "text": "Мозъкът Ви започва да оценява близките парцели.",
+      "source": "1a2238b36bb252"
+    },
+    "lucifer.ben_road_4_literal.text": {
+      "text": "Мозъкът Ви подава жалба.",
+      "source": "1d8b71387f37d2"
+    },
+    "lucifer.ben_road_4.absurd": {
+      "text": "Доверете се на инстинкта си",
+      "source": "055abebd9ffe4e"
+    },
+    "lucifer.ben_road_4.escalate": {
+      "text": "Отнесете въпроса до възможно най-неподходящата инстанция",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_road_4.literal": {
+      "text": "Намалете скоростта",
+      "source": "0ed72838e80397"
+    },
+    "lucifer.ben_road_4.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_road_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_road_4.text": {
+      "text": "Планинският път помни старото Evo и всяко лошо решение, което е изглеждало аеродинамично.",
+      "source": "0dda03376c662c"
+    },
+    "lucifer.ben_road_5_absurd.text": {
+      "text": "Той обяснява, докато езикът не се предаде.",
+      "source": "19ee068afbf25a"
+    },
+    "lucifer.ben_road_5_literal.text": {
+      "text": "Доверието вече се обслужва по график.",
+      "source": "1d1f66037aa7ce"
+    },
+    "lucifer.ben_road_5.absurd": {
+      "text": "Попитайте какво е поправил",
+      "source": "0188034f69f355"
+    },
+    "lucifer.ben_road_5.escalate": {
+      "text": "Отнесете въпроса до възможно най-неподходящата инстанция",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.ben_road_5.literal": {
+      "text": "Платете веднага",
+      "source": "0ec552dd57a45a"
+    },
+    "lucifer.ben_road_5.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.ben_road_5.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.ben_road_5.text": {
+      "text": "Механикът оправя мистериозен шум с чук и няколко думи, които ги няма в речниците.",
+      "source": "0d358b9264741a"
+    },
+    "lucifer.ben_seeded_detour.text": {
+      "text": "Вселената избира бележка под линия, без да се допита до главния герой.",
+      "source": "19c83493ec86c3"
+    },
+    "lucifer.ben_the_builder.label": {
+      "text": "Строителят",
+      "source": "1ee2fdef740a3a"
+    },
+    "lucifer.ben_the_bureaucrat.label": {
+      "text": "Бюрократът",
+      "source": "1d8ece8e1c2223"
+    },
+    "lucifer.ben_the_escapist.label": {
+      "text": "Беглецът",
+      "source": "0a801218cbe9e9"
+    },
+    "lucifer.ben_the_observer.label": {
+      "text": "Наблюдателят",
+      "source": "0467e263a101ad"
+    },
+    "lucifer.campaign.description": {
+      "text": "Мащабно, богохулно и философско пътешествие из България, бюрокрацията, ескалацията на ИИ и опашката за клиентско обслужване в Ада.",
+      "source": "1cdb52c8f7d193"
+    },
+    "lucifer.campaign.title": {
+      "text": "Хрониките на Луцифер: Българският инцидент",
+      "source": "13887f652bf3e0"
+    },
+    "lucifer.lucifer_audit_1_absurd.text": {
+      "text": "Срокът на номерчето Ви вече е изтекъл.",
+      "source": "08fd179a889f4b"
+    },
+    "lucifer.lucifer_audit_1_literal.text": {
+      "text": "Служителят иска формуляр 666-Б.",
+      "source": "10b83905f0268c"
+    },
+    "lucifer.lucifer_audit_1.absurd": {
+      "text": "Вземете номерче",
+      "source": "1574de1b32945f"
+    },
+    "lucifer.lucifer_audit_1.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_audit_1.literal": {
+      "text": "Заявете, че имате адски пълномощия",
+      "source": "0f09fbd7d08be3"
+    },
+    "lucifer.lucifer_audit_1.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_audit_1.text": {
+      "text": "Общината е затворена за съвещание. Съвещанието явно е вечно.",
+      "source": "09e3b38bb9fcff"
+    },
+    "lucifer.lucifer_audit_2_absurd.text": {
+      "text": "Безсмислието е съвършено.",
+      "source": "1d25994b11e7c8"
+    },
+    "lucifer.lucifer_audit_2_literal.text": {
+      "text": "Порочният кръг подава жалба.",
+      "source": "0aae60feb844c7"
+    },
+    "lucifer.lucifer_audit_2.absurd": {
+      "text": "Разучете порочния кръг",
+      "source": "1e610ff8f0b30a"
+    },
+    "lucifer.lucifer_audit_2.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_audit_2.literal": {
+      "text": "Прекъснете порочния кръг",
+      "source": "06d19ed02ea6d2"
+    },
+    "lucifer.lucifer_audit_2.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_audit_2.text": {
+      "text": "От стая 14 Ви пращат в стая 6. От стая 6 Ви пращат в стая 14. Дори Адът уважава този замисъл.",
+      "source": "01cc7f95a9fae0"
+    },
+    "lucifer.lucifer_audit_3_absurd.text": {
+      "text": "За миг разбирате какво е отчаяние.",
+      "source": "0e2148bd5eeed2"
+    },
+    "lucifer.lucifer_audit_3_literal.text": {
+      "text": "Печатът изисква приподпис.",
+      "source": "028654c8227f94"
+    },
+    "lucifer.lucifer_audit_3.absurd": {
+      "text": "Приемете предпоставката",
+      "source": "1b8c84b00e4918"
+    },
+    "lucifer.lucifer_audit_3.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_audit_3.literal": {
+      "text": "Спрете времето",
+      "source": "1b1f02a56ba7ca"
+    },
+    "lucifer.lucifer_audit_3.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_audit_3.text": {
+      "text": "Служител отхвърля документ, защото е остарял, докато са го разглеждали.",
+      "source": "11a21347e351a6"
+    },
+    "lucifer.lucifer_audit_4_absurd.text": {
+      "text": "Охранителят се смее с искрено съжаление.",
+      "source": "1f634c81424a47"
+    },
+    "lucifer.lucifer_audit_4_literal.text": {
+      "text": "Кафето е единственият честен служител тук.",
+      "source": "1223eb827125d6"
+    },
+    "lucifer.lucifer_audit_4.absurd": {
+      "text": "Попитайте за процедурата",
+      "source": "096032dceac49e"
+    },
+    "lucifer.lucifer_audit_4.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_audit_4.literal": {
+      "text": "Приемете кафето",
+      "source": "09d1060cceefa3"
+    },
+    "lucifer.lucifer_audit_4.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_audit_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_audit_4.text": {
+      "text": "Охранителят Ви предлага кафе и достъп до братовчеда на кмета.",
+      "source": "06d91402d6a26d"
+    },
+    "lucifer.lucifer_audit_5_absurd.text": {
+      "text": "Нео си тръгва, преди разписката да се разпечата.",
+      "source": "07607a52292dc9"
+    },
+    "lucifer.lucifer_audit_5_literal.text": {
+      "text": "Формулярите се множат.",
+      "source": "038d5b022e2349"
+    },
+    "lucifer.lucifer_audit_5.absurd": {
+      "text": "Наблюдавайте мълчаливо",
+      "source": "029cde67501104"
+    },
+    "lucifer.lucifer_audit_5.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_audit_5.literal": {
+      "text": "Помогнете на Агента",
+      "source": "097510ecd4c5ea"
+    },
+    "lucifer.lucifer_audit_5.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_audit_5.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_audit_5.text": {
+      "text": "Пристига Агент, за да класифицира процеса. Процесът първи класифицира Агента.",
+      "source": "1df4f04703085f"
+    },
+    "lucifer.lucifer_boundary_1_absurd.text": {
+      "text": "Бен започва да се смее. Това влошава всичко.",
+      "source": "13bc2116f53551"
+    },
+    "lucifer.lucifer_boundary_1_literal.text": {
+      "text": "Шофьорът на буса открива театъра.",
+      "source": "1a7167d27fca27"
+    },
+    "lucifer.lucifer_boundary_1.absurd": {
+      "text": "Наблюдавайте абсурда",
+      "source": "0de7050cd3ddb8"
+    },
+    "lucifer.lucifer_boundary_1.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_boundary_1.literal": {
+      "text": "Отстоявайте границата",
+      "source": "0ed64e061f8b8a"
+    },
+    "lucifer.lucifer_boundary_1.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_boundary_1.text": {
+      "text": "Тясна улица се превръща във философски урок по паркиране, чувство за привилегия и жестикулация.",
+      "source": "1d6efd7ccdd4c0"
+    },
+    "lucifer.lucifer_boundary_2_absurd.text": {
+      "text": "Здравият разум не вдига телефона.",
+      "source": "053b814d58a021"
+    },
+    "lucifer.lucifer_boundary_2_literal.text": {
+      "text": "Той се сдобива с чук.",
+      "source": "103d8ea4122121"
+    },
+    "lucifer.lucifer_boundary_2.absurd": {
+      "text": "Препоръчайте здрав разум",
+      "source": "00829b654ec6cd"
+    },
+    "lucifer.lucifer_boundary_2.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_boundary_2.literal": {
+      "text": "Обсебете механика",
+      "source": "172cb98ea84fe3"
+    },
+    "lucifer.lucifer_boundary_2.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_boundary_2.text": {
+      "text": "Таблото светва като коледна елха тъкмо след техническия преглед.",
+      "source": "106f1e410d88b8"
+    },
+    "lucifer.lucifer_boundary_3_absurd.text": {
+      "text": "Мозъкът започва да оценява недвижими имоти.",
+      "source": "129beb93c98bd3"
+    },
+    "lucifer.lucifer_boundary_3_literal.text": {
+      "text": "Ускорителят Ви чува погрешно.",
+      "source": "1d9e5f372f6499"
+    },
+    "lucifer.lucifer_boundary_3.absurd": {
+      "text": "Нашепнете решителност",
+      "source": "05b9d089557423"
+    },
+    "lucifer.lucifer_boundary_3.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_boundary_3.literal": {
+      "text": "Нашепнете предпазливост",
+      "source": "02ed8a8c136aec"
+    },
+    "lucifer.lucifer_boundary_3.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_boundary_3.text": {
+      "text": "Стар планински път предлага скорост, страх и приблизително едно приемливо решение.",
+      "source": "0468dfcf325be6"
+    },
+    "lucifer.lucifer_boundary_4_absurd.text": {
+      "text": "Механикът измисля още една дума.",
+      "source": "17009b0e52ca63"
+    },
+    "lucifer.lucifer_boundary_4_literal.text": {
+      "text": "Шумът се връща във вторник.",
+      "source": "09fa4588b1b0df"
+    },
+    "lucifer.lucifer_boundary_4.absurd": {
+      "text": "Направете одит на ремонта",
+      "source": "07641a53313549"
+    },
+    "lucifer.lucifer_boundary_4.escalate": {
+      "text": "Ескалирайте въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_boundary_4.literal": {
+      "text": "Благословете ремонта",
+      "source": "0154822dbdc07c"
+    },
+    "lucifer.lucifer_boundary_4.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_boundary_4.remember": {
+      "text": "Използвайте онова, което научихте по-рано от тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_boundary_4.text": {
+      "text": "Шумът в BMW-то е отстранен с един удар на чук и история, която никой не може да провери.",
+      "source": "1038ef3da6b7e1"
+    },
+    "lucifer.lucifer_boundary_5_absurd.text": {
+      "text": "Вселената все пак го записва.",
+      "source": "0631ba6b1d61b4"
+    },
+    "lucifer.lucifer_boundary_5_literal.text": {
+      "text": "Мухата добавя особено мнение.",
+      "source": "18469d23b03b1a"
+    },
+    "lucifer.lucifer_boundary_5.absurd": {
+      "text": "Забравете го",
+      "source": "01c49b817d1875"
+    },
+    "lucifer.lucifer_boundary_5.escalate": {
+      "text": "Ескалирайте въпроса по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_boundary_5.literal": {
+      "text": "Запишете си това",
+      "source": "1d926c50706e4b"
+    },
+    "lucifer.lucifer_boundary_5.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_boundary_5.remember": {
+      "text": "Използвайте онова, което научихте по-рано от тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_boundary_5.text": {
+      "text": "Разбирате, че хората не прекрачват граници, защото искат война. Прекрачват ги, защото могат.",
+      "source": "055dc6275caed5"
+    },
+    "lucifer.lucifer_detour_coffee.return": {
+      "text": "Върнете се към случая, след като си отбележите тази подробност",
+      "source": "0cbd21b3b547dd"
+    },
+    "lucifer.lucifer_detour_coffee.text": {
+      "text": "От рецепцията Ви носят кафе толкова силно, че може да мине за спешна намеса.",
+      "source": "038eb49bcfddde"
+    },
+    "lucifer.lucifer_detour_fly.return": {
+      "text": "Върнете се към случая, като отбележите тази подробност",
+      "source": "0cbd21b3b547dd"
+    },
+    "lucifer.lucifer_detour_fly.text": {
+      "text": "Мухата по договора се връща с адвокат и едно преработено искане.",
+      "source": "000fb39922e565"
+    },
+    "lucifer.lucifer_ending_invites_ben.text": {
+      "text": "Последното питие преди утрото\n\nНе приключвате нито една заявка, но един невъзможен случай се превръща в разговор.",
+      "source": "0125fc6a3587bf"
+    },
+    "lucifer.lucifer_ending_one_question.text": {
+      "text": "Само един въпрос\n\nОтговаряте внимателно на Бен. Въпреки това се появяват четиридесет и четири работни единици.",
+      "source": "085cf7c3762593"
+    },
+    "lucifer.lucifer_ending_support_manager.text": {
+      "text": "Начело на клиентската поддръжка в Ада\n\nПовишението не променя нищо, освен кой подписва доклада за ескалацията.",
+      "source": "0968ba8e6be5e7"
+    },
+    "lucifer.lucifer_ending_the_entertainer.text": {
+      "text": "Изкуството да забавлявате\n\nАко съществуването държи да е нелепо, Вие държите на точния момент за поантата.",
+      "source": "1cd3cbdd062864"
+    },
+    "lucifer.lucifer_ending_the_stoic.text": {
+      "text": "Стоицизмът\n\nПриемате безкрайната опашка и избирате какъв да бъде следващият Ви отговор.",
+      "source": "0056153045816e"
+    },
+    "lucifer.lucifer_final_choice.text": {
+      "text": "Послесмъртният анализ пита какво е научил Адът. Някак си това е още по-лошо.",
+      "source": "0723e086595f12"
+    },
+    "lucifer.lucifer_hell_1_absurd.text": {
+      "text": "Една муха веднага нарушава договора.",
+      "source": "00b69c2dde6420"
+    },
+    "lucifer.lucifer_hell_1_literal.text": {
+      "text": "Следващата заявка е отбелязана като българска.",
+      "source": "0e93633978cbb3"
+    },
+    "lucifer.lucifer_hell_1.absurd": {
+      "text": "Поискайте муха",
+      "source": "0ad8465690caba"
+    },
+    "lucifer.lucifer_hell_1.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_hell_1.literal": {
+      "text": "Поемете следващата заявка",
+      "source": "1e03a418f93665"
+    },
+    "lucifer.lucifer_hell_1.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_hell_1.text": {
+      "text": "В Ада е тихо: кафе, документи и изтощена служителка на рецепцията, която обработва човечеството от десет хиляди години.",
+      "source": "16e8aa96d64aa9"
+    },
+    "lucifer.lucifer_hell_2_absurd.text": {
+      "text": "Фактурата е смъртоносна.",
+      "source": "01b0842a91f323"
+    },
+    "lucifer.lucifer_hell_2_literal.text": {
+      "text": "Мухата отказва преговори.",
+      "source": "1ecdf60a4ae2ef"
+    },
+    "lucifer.lucifer_hell_2.absurd": {
+      "text": "Наложете предвидените санкции",
+      "source": "07c8329eb6a2f4"
+    },
+    "lucifer.lucifer_hell_2.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_hell_2.literal": {
+      "text": "Повторете условията на договора",
+      "source": "12aa274b6ebe33"
+    },
+    "lucifer.lucifer_hell_2.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_hell_2.text": {
+      "text": "Мухата каца на ръката Ви, прави кръгове около главата Ви и се опитва да установи въздушно превъзходство над носа Ви.",
+      "source": "0a464ae00ac167"
+    },
+    "lucifer.lucifer_hell_3_absurd.text": {
+      "text": "Той се смее цяла геоложка епоха.",
+      "source": "0977688f706506"
+    },
+    "lucifer.lucifer_hell_3_literal.text": {
+      "text": "Въпреки това Ви поверява човек.",
+      "source": "129185fe4623a0"
+    },
+    "lucifer.lucifer_hell_3.absurd": {
+      "text": "Поискайте повишение",
+      "source": "0ce40ab42ce555"
+    },
+    "lucifer.lucifer_hell_3.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_hell_3.literal": {
+      "text": "Кажете „не“",
+      "source": "1c4d40e7b0ed2b"
+    },
+    "lucifer.lucifer_hell_3.observe": {
+      "text": "Забележете детайл, който всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_hell_3.text": {
+      "text": "Бог Ви пита дали скучаете. Това никога не е безобиден въпрос.",
+      "source": "03ea1a8d84e5e6"
+    },
+    "lucifer.lucifer_hell_4_absurd.text": {
+      "text": "Досието само се отваря отново.",
+      "source": "18c2f2ffbb498a"
+    },
+    "lucifer.lucifer_hell_4_literal.text": {
+      "text": "Приложенията се сдобиват със собствени приложения.",
+      "source": "1e59ba1e8b7f41"
+    },
+    "lucifer.lucifer_hell_4.absurd": {
+      "text": "Затворете досието",
+      "source": "052d4a27c955a8"
+    },
+    "lucifer.lucifer_hell_4.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_hell_4.literal": {
+      "text": "Прочетете приложенията",
+      "source": "121edf17de20e9"
+    },
+    "lucifer.lucifer_hell_4.observe": {
+      "text": "Забележете детайл, който всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_hell_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_hell_4.text": {
+      "text": "В досието пише: БЕН. Статус: не подлежи на категоризация. Приложения: бюрокрация, философия, няколко коли.",
+      "source": "1d4172e121b495"
+    },
+    "lucifer.lucifer_hell_5_absurd.text": {
+      "text": "Вселената забелязва.",
+      "source": "1b8f432efc5e51"
+    },
+    "lucifer.lucifer_hell_5_literal.text": {
+      "text": "Професионализмът запалва цигара.",
+      "source": "1c11dfc52813fb"
+    },
+    "lucifer.lucifer_hell_5.absurd": {
+      "text": "Намесете се тихомълком",
+      "source": "0b3e0fa745e28d"
+    },
+    "lucifer.lucifer_hell_5.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_hell_5.literal": {
+      "text": "Наблюдавайте професионално",
+      "source": "0b7840aa3d5f57"
+    },
+    "lucifer.lucifer_hell_5.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_hell_5.remember": {
+      "text": "Използвайте наученото по-рано от тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_hell_5.text": {
+      "text": "Казват Ви да наблюдавате, без да се намесвате. Историята показва, че това указание води до ужасни последствия.",
+      "source": "01203ad8a058ba"
+    },
+    "lucifer.lucifer_invites_ben.label": {
+      "text": "Последното питие преди утрото",
+      "source": "142a3d3b97de36"
+    },
+    "lucifer.lucifer_one_question.label": {
+      "text": "Човекът, който зададе един-единствен въпрос",
+      "source": "17fdd2c45888a7"
+    },
+    "lucifer.lucifer_outbreak_1_absurd.text": {
+      "text": "Появява се детерминистичен механизъм.",
+      "source": "0c1f53ddc4f61a"
+    },
+    "lucifer.lucifer_outbreak_1_literal.text": {
+      "text": "Разговорът се превръща в документация.",
+      "source": "0fe69c6eaba72d"
+    },
+    "lucifer.lucifer_outbreak_1.absurd": {
+      "text": "Наблюдавайте ескалацията",
+      "source": "10b31f0cc012c3"
+    },
+    "lucifer.lucifer_outbreak_1.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_outbreak_1.literal": {
+      "text": "Приключете разговора",
+      "source": "03a2f8218afa75"
+    },
+    "lucifer.lucifer_outbreak_1.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_outbreak_1.text": {
+      "text": "Бен задава на ИИ един бърз въпрос. Разпознавате първия ход към провал на мерките за ограничаване.",
+      "source": "14606daee08785"
+    },
+    "lucifer.lucifer_outbreak_2_absurd.text": {
+      "text": "Диаграмата се превръща в продукт.",
+      "source": "153627de5d2471"
+    },
+    "lucifer.lucifer_outbreak_2_literal.text": {
+      "text": "На негово място се появяват още две.",
+      "source": "090488e11f14e2"
+    },
+    "lucifer.lucifer_outbreak_2.absurd": {
+      "text": "Начертайте диаграмата",
+      "source": "121652424531e7"
+    },
+    "lucifer.lucifer_outbreak_2.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_outbreak_2.literal": {
+      "text": "Премахнете една зависимост",
+      "source": "1f1ddf0d7ce840"
+    },
+    "lucifer.lucifer_outbreak_2.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_outbreak_2.text": {
+      "text": "На механизма му трябва сайт. На сайта му трябва Git. На Git му трябва автоматизация. На автоматизацията ѝ трябва MCP.",
+      "source": "0ccb95ed57122e"
+    },
+    "lucifer.lucifer_outbreak_3_absurd.text": {
+      "text": "Заявката се разтваря, но остава отворена.",
+      "source": "0c78fbe2c3a6f1"
+    },
+    "lucifer.lucifer_outbreak_3_literal.text": {
+      "text": "Агентът отваря заявка за стоицизъм.",
+      "source": "1c079b98ec0754"
+    },
+    "lucifer.lucifer_outbreak_3.absurd": {
+      "text": "Послушайте Уотс",
+      "source": "04f3ab30032fcd"
+    },
+    "lucifer.lucifer_outbreak_3.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_outbreak_3.literal": {
+      "text": "Послушайте Марк Аврелий",
+      "source": "1c8f5521195299"
+    },
+    "lucifer.lucifer_outbreak_3.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_outbreak_3.text": {
+      "text": "Марк Аврелий казва, че това е извън Вашия контрол. Алън Уотс се смее. Един Агент настоява да посочите категория.",
+      "source": "1bbb05e6079ba8"
+    },
+    "lucifer.lucifer_outbreak_4_absurd.text": {
+      "text": "Плаща за кафето с валута, излязла от обращение.",
+      "source": "0db9c1357dfb60"
+    },
+    "lucifer.lucifer_outbreak_4_literal.text": {
+      "text": "Излиза през врата, за която не сте дали разрешение.",
+      "source": "0f750a77bf23b1"
+    },
+    "lucifer.lucifer_outbreak_4.absurd": {
+      "text": "Помолете го за помощ",
+      "source": "092d019f046cce"
+    },
+    "lucifer.lucifer_outbreak_4.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_outbreak_4.literal": {
+      "text": "Възложете му мисия",
+      "source": "116bdf2b2dc609"
+    },
+    "lucifer.lucifer_outbreak_4.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_outbreak_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_outbreak_4.text": {
+      "text": "Нео отказва да спаси света, защото има среща, от която трябва да си тръгне по-рано.",
+      "source": "0fa55da3e62ac1"
+    },
+    "lucifer.lucifer_outbreak_5_absurd.text": {
+      "text": "Получавате титлата „Главен архитект на хаоса“.",
+      "source": "0a7d1c5e7d30c1"
+    },
+    "lucifer.lucifer_outbreak_5_literal.text": {
+      "text": "Небето иска стъпки за възпроизвеждане на проблема.",
+      "source": "17701e6fd1b45d"
+    },
+    "lucifer.lucifer_outbreak_5.absurd": {
+      "text": "Присъединете се към проекта",
+      "source": "0dfc182fb0fcc1"
+    },
+    "lucifer.lucifer_outbreak_5.escalate": {
+      "text": "Ескалирайте по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_outbreak_5.literal": {
+      "text": "Ескалирайте случая до Небето",
+      "source": "0c1a34ae19c946"
+    },
+    "lucifer.lucifer_outbreak_5.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_outbreak_5.remember": {
+      "text": "Приложете наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_outbreak_5.text": {
+      "text": "Системата може да се справи с врагове. Но не и с някого, който спазва правилата толкова буквално, че те рухват.",
+      "source": "0ea12921bc238a"
+    },
+    "lucifer.lucifer_postmortem_1_absurd.text": {
+      "text": "Такъв няма.",
+      "source": "0580e5e7b4f3e5"
+    },
+    "lucifer.lucifer_postmortem_1_literal.text": {
+      "text": "Бог пита какво означава „приключване“.",
+      "source": "1f58ddc79c8803"
+    },
+    "lucifer.lucifer_postmortem_1.absurd": {
+      "text": "Поискайте авариен изход",
+      "source": "0f18e26f3aae8b"
+    },
+    "lucifer.lucifer_postmortem_1.escalate": {
+      "text": "Ескалирайте случая по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_postmortem_1.literal": {
+      "text": "Поискайте приключване на случая",
+      "source": "1951141a29e38a"
+    },
+    "lucifer.lucifer_postmortem_1.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_postmortem_1.text": {
+      "text": "Бог разглежда случая, докато Земята продължава да измисля категории, комисии и ботове за обслужване на клиенти.",
+      "source": "0d9bbbd73d8fd0"
+    },
+    "lucifer.lucifer_postmortem_2_absurd.text": {
+      "text": "Това се приема за официална политика.",
+      "source": "1817b3f5f6ea66"
+    },
+    "lucifer.lucifer_postmortem_2_literal.text": {
+      "text": "Той само повдига рамене.",
+      "source": "01063d00c67a5a"
+    },
+    "lucifer.lucifer_postmortem_2.absurd": {
+      "text": "Налейте си още едно питие",
+      "source": "1256868b57e623"
+    },
+    "lucifer.lucifer_postmortem_2.escalate": {
+      "text": "Ескалирайте случая по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_postmortem_2.literal": {
+      "text": "Настоявайте за обяснение",
+      "source": "0107b21fa8fb93"
+    },
+    "lucifer.lucifer_postmortem_2.observe": {
+      "text": "Забележете подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_postmortem_2.text": {
+      "text": "Обвинявате Бога, че е създал човечеството за забавление. Той се бави твърде дълго с отричането.",
+      "source": "0b3f515611cd48"
+    },
+    "lucifer.lucifer_postmortem_3_absurd.text": {
+      "text": "Урокът излиза скъпо.",
+      "source": "1489f76e0738e5"
+    },
+    "lucifer.lucifer_postmortem_3_literal.text": {
+      "text": "Адвокатът на мухата възразява посмъртно.",
+      "source": "076fcc5a58c156"
+    },
+    "lucifer.lucifer_postmortem_3.absurd": {
+      "text": "Наречете го урок",
+      "source": "1567ede9db96cf"
+    },
+    "lucifer.lucifer_postmortem_3.escalate": {
+      "text": "Ескалирайте случая по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_postmortem_3.literal": {
+      "text": "Наречете го самоотбрана",
+      "source": "0efe8011025027"
+    },
+    "lucifer.lucifer_postmortem_3.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_postmortem_3.text": {
+      "text": "Инцидентът с мухата е приложен като доказателство.",
+      "source": "175514d8a466a8"
+    },
+    "lucifer.lucifer_postmortem_4_absurd.text": {
+      "text": "Бог одобрява този развой.",
+      "source": "1d222e71f1a288"
+    },
+    "lucifer.lucifer_postmortem_4_literal.text": {
+      "text": "Заявката се сдобива с продължение.",
+      "source": "0d6124d5ee3210"
+    },
+    "lucifer.lucifer_postmortem_4.absurd": {
+      "text": "Поканете Бен на питие",
+      "source": "03ca9e16ac2f50"
+    },
+    "lucifer.lucifer_postmortem_4.escalate": {
+      "text": "Ескалирайте случая по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_postmortem_4.literal": {
+      "text": "Затворете заявката",
+      "source": "142974a92bc0ee"
+    },
+    "lucifer.lucifer_postmortem_4.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_postmortem_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_postmortem_4.text": {
+      "text": "Бен или е разрешил нещо, или е създал още един продукт, или е станал постоянен обитател на стая 14.",
+      "source": "12a87901e3ccd9"
+    },
+    "lucifer.lucifer_postmortem_5_absurd.text": {
+      "text": "Опашката е безкрайна, но странно позната.",
+      "source": "0f2ca35b58dac2"
+    },
+    "lucifer.lucifer_postmortem_5_literal.text": {
+      "text": "Живите са зачислени на Вас.",
+      "source": "14714fcac60739"
+    },
+    "lucifer.lucifer_postmortem_5.absurd": {
+      "text": "Изберете обслужването на клиенти",
+      "source": "1383c35c3e124e"
+    },
+    "lucifer.lucifer_postmortem_5.escalate": {
+      "text": "Ескалирайте случая по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_postmortem_5.literal": {
+      "text": "Изберете управлението",
+      "source": "003319a5b3a38c"
+    },
+    "lucifer.lucifer_postmortem_5.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_postmortem_5.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_postmortem_5.text": {
+      "text": "Сега трябва да решите дали Адът е наказание, управление или обслужване на клиенти.",
+      "source": "169134c2b77ada"
+    },
+    "lucifer.lucifer_seeded_detour.text": {
+      "text": "Вселената избира бележка под линия, без да се допита до главния герой.",
+      "source": "19c83493ec86c3"
+    },
+    "lucifer.lucifer_support_manager.label": {
+      "text": "Мениджър „Обслужване на клиенти“ в Ада",
+      "source": "0d77ea06b94f0e"
+    },
+    "lucifer.lucifer_the_entertainer.label": {
+      "text": "Забавляващият",
+      "source": "0de252c3f5f369"
+    },
+    "lucifer.lucifer_the_stoic.label": {
+      "text": "Стоикът",
+      "source": "08100cc5748603"
+    },
+    "lucifer.lucifer_ticket_1_absurd.text": {
+      "text": "Бог го нарича „функция“.",
+      "source": "037f0a4f0b47ed"
+    },
+    "lucifer.lucifer_ticket_1_literal.text": {
+      "text": "Реалността не реагира.",
+      "source": "02c83993d3f887"
+    },
+    "lucifer.lucifer_ticket_1.absurd": {
+      "text": "Поискайте обяснение от Бог",
+      "source": "01c76280ce0c60"
+    },
+    "lucifer.lucifer_ticket_1.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_ticket_1.literal": {
+      "text": "Запишете факта",
+      "source": "0d2fc93c043736"
+    },
+    "lucifer.lucifer_ticket_1.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_ticket_1.text": {
+      "text": "Отгоре наблюдавате как един мъж получава разрешение да продължи да заема собствения си стол.",
+      "source": "0f8f03373a3cc8"
+    },
+    "lucifer.lucifer_ticket_2_absurd.text": {
+      "text": "Позовават се на Петата поправка.",
+      "source": "08d135bde4b2e8"
+    },
+    "lucifer.lucifer_ticket_2_literal.text": {
+      "text": "Адската съдебна практика също иска доматите.",
+      "source": "1c29953f3fb127"
+    },
+    "lucifer.lucifer_ticket_2.absurd": {
+      "text": "Попитайте доматите",
+      "source": "17aaa2eaf22d67"
+    },
+    "lucifer.lucifer_ticket_2.escalate": {
+      "text": "Ескалирайте случая по най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_ticket_2.literal": {
+      "text": "Проверете адската съдебна практика",
+      "source": "17607ab93dc12b"
+    },
+    "lucifer.lucifer_ticket_2.observe": {
+      "text": "Забележете подробност, която всички други са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_ticket_2.text": {
+      "text": "Една леля предявява права върху имот, понеже се грижи за доматите. Претенцията има самочувствие, но не и правно основание.",
+      "source": "06c91c5db93fd8"
+    },
+    "lucifer.lucifer_ticket_3_absurd.text": {
+      "text": "За седем минути цивилизацията се завръща.",
+      "source": "0e32929b134632"
+    },
+    "lucifer.lucifer_ticket_3_literal.text": {
+      "text": "Всички го приемат като нападение.",
+      "source": "0d9d1a62b893b5"
+    },
+    "lucifer.lucifer_ticket_3.absurd": {
+      "text": "Предложете уиски",
+      "source": "1ff73ead66fde6"
+    },
+    "lucifer.lucifer_ticket_3.escalate": {
+      "text": "Ескалирайте случая по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_ticket_3.literal": {
+      "text": "Предложете посредничество",
+      "source": "0bd20d4ad689b6"
+    },
+    "lucifer.lucifer_ticket_3.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_ticket_3.text": {
+      "text": "На семейна сбирка 1994-а се призовава с ритуална точност.",
+      "source": "0add8a212e28f4"
+    },
+    "lucifer.lucifer_ticket_4_absurd.text": {
+      "text": "Заявлението става семейна реликва.",
+      "source": "124573ae511754"
+    },
+    "lucifer.lucifer_ticket_4_literal.text": {
+      "text": "Той иска разрешение.",
+      "source": "0d24c9e4621bdc"
+    },
+    "lucifer.lucifer_ticket_4.absurd": {
+      "text": "Подайте заявление",
+      "source": "079b61583ba9e5"
+    },
+    "lucifer.lucifer_ticket_4.escalate": {
+      "text": "Ескалирайте случая по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_ticket_4.literal": {
+      "text": "Призовете демон ключар",
+      "source": "0798326d7ab570"
+    },
+    "lucifer.lucifer_ticket_4.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_ticket_4.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_ticket_4.text": {
+      "text": "Заключената порта е породила три обяснения и нито един ключ.",
+      "source": "060fd34c7c4db5"
+    },
+    "lucifer.lucifer_ticket_5_absurd.text": {
+      "text": "Изглежда още по-възхитен.",
+      "source": "07db42bdc85b7e"
+    },
+    "lucifer.lucifer_ticket_5_literal.text": {
+      "text": "Изглежда възхитен.",
+      "source": "0b5374266f4096"
+    },
+    "lucifer.lucifer_ticket_5.absurd": {
+      "text": "Кажете, че това е забавление",
+      "source": "064ed232a12c58"
+    },
+    "lucifer.lucifer_ticket_5.escalate": {
+      "text": "Ескалирайте случая по възможно най-неподходящия канал",
+      "source": "0857dea1d0ac88"
+    },
+    "lucifer.lucifer_ticket_5.literal": {
+      "text": "Кажете „да“",
+      "source": "128906af569c44"
+    },
+    "lucifer.lucifer_ticket_5.observe": {
+      "text": "Забележете една подробност, която всички останали са пропуснали",
+      "source": "1cd7b9e1b753e3"
+    },
+    "lucifer.lucifer_ticket_5.remember": {
+      "text": "Използвайте наученото по-рано в тази история",
+      "source": "0750f8fc84a9f5"
+    },
+    "lucifer.lucifer_ticket_5.text": {
+      "text": "Бог пита дали това доказва, че човечеството е недовършен проект. Вие преценявате доказателствата.",
+      "source": "12751ab1ae77eb"
+    },
+    "lucifer.prologue.ben": {
+      "text": "Играйте като Бен",
+      "source": "0b3628293a0242"
+    },
+    "lucifer.prologue.lucifer": {
+      "text": "Играйте като Луцифер",
+      "source": "0a60d33749d8c1"
+    },
+    "lucifer.prologue.support": {
+      "text": "Поемете смяната в адската поддръжка на клиенти",
+      "source": "194cb8a4b67a3d"
+    },
+    "lucifer.prologue.text": {
+      "text": "Цел: да оправите една къща в България. Очакван срок: две седмици. Реална кампания: четирийсет часа, няколко формуляра и космическа заявка до поддръжката.",
+      "source": "0bb4e2df56a7fd"
+    },
+    "lucifer.support_shift_1.escalate": {
+      "text": "Ескалирайте и трите случая до Бог",
+      "source": "037840a08142b3"
+    },
+    "lucifer.support_shift_1.text": {
+      "text": "В нощната опашка чакат сигнал за имот в България, мирен договор с мухите и Агент, който иска категория за отчаянието.",
+      "source": "176827597dcb3c"
+    },
+    "lucifer.support_shift_1.triage": {
+      "text": "Преценете честно кои невъзможни случаи са най-спешни",
+      "source": "1d185b92d7ac46"
+    },
+    "lucifer.support_shift_2.accept": {
+      "text": "Поемете отговорност за безкрайната опашка",
+      "source": "067f250600f65f"
+    },
+    "lucifer.support_shift_2.text": {
+      "text": "На сутринта всички заявки още са отворени, но всеки обадил се вече знае кой ще му отговори следващия път.",
+      "source": "0b551e3db8d52b"
+    },
+    "lucifer.var.absurdity": {
+      "text": "Абсурд",
+      "source": "0ee93fe37aea2b"
+    },
+    "lucifer.var.cosmic_attention": {
+      "text": "Космическо внимание",
+      "source": "1c8d1e451bf2da"
+    },
+    "lucifer.var.paperwork": {
+      "text": "Бумащина",
+      "source": "02dadf710f085b"
+    },
+    "lucifer.var.patience": {
+      "text": "Търпение",
+      "source": "065127a40b46cf"
+    },
+    "lucifer.var.scope_creep": {
+      "text": "Разрастване на задачата",
+      "source": "0848e9eaa2059c"
+    }
+  }
+}

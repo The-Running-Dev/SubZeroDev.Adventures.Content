@@ -1,0 +1,543 @@
+{
+  "$comment": "Machine translation of bulgaria-enterprise 2.0.0 into bg by gpt-6-sol (codex). Not reviewed. Authored text in translations/authored/bulgaria-enterprise.bg.json wins.",
+  "origin": "machine",
+  "model": "gpt-6-sol",
+  "entries": {
+    "$catalog.contentNotice": {
+      "text": "Дългове, фалит, проверки, натиск в работата, провал в бизнеса и леки шеги с избягването на данъци.",
+      "source": "14444a7681ae5f"
+    },
+    "$catalog.description": {
+      "text": "Клиенти, данъци, наемане на служители, растеж, парични потоци и цената на още една възможност — сега с доста повече начини фирмата да приключи (повечето могат да се преживеят).",
+      "source": "0d3357de9ba207"
+    },
+    "$catalog.duration": {
+      "text": "10–15 минути за всеки маршрут",
+      "source": "126948cbe5f522"
+    },
+    "$catalog.title": {
+      "text": "Предприятие",
+      "source": "1b608aa8ea68d7"
+    },
+    "enterprise.achievement_company_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_company_route_event_1a.name": {
+      "text": "Намерена: лоялността на служителя",
+      "source": "101ec9f28c09a5"
+    },
+    "enterprise.achievement_company_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_company_route_event_1b.name": {
+      "text": "Намерена: лоялността на служителя",
+      "source": "101ec9f28c09a5"
+    },
+    "enterprise.achievement_company_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_company_route_event_2a.name": {
+      "text": "Намерена: лоялността на служителя",
+      "source": "101ec9f28c09a5"
+    },
+    "enterprise.achievement_company_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_company_route_event_2b.name": {
+      "text": "Намерена: лоялността на служителя",
+      "source": "101ec9f28c09a5"
+    },
+    "enterprise.achievement_consultant_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_consultant_route_event_1a.name": {
+      "text": "Намерено: доверието на клиента",
+      "source": "07cc34f2b725f7"
+    },
+    "enterprise.achievement_consultant_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_consultant_route_event_1b.name": {
+      "text": "Намерено: доверието на клиента",
+      "source": "07cc34f2b725f7"
+    },
+    "enterprise.achievement_consultant_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_consultant_route_event_2a.name": {
+      "text": "Намерено: доверието на клиента",
+      "source": "07cc34f2b725f7"
+    },
+    "enterprise.achievement_consultant_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_consultant_route_event_2b.name": {
+      "text": "Намерено: доверието на клиента",
+      "source": "07cc34f2b725f7"
+    },
+    "enterprise.achievement_pressure_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_pressure_route_event_1a.name": {
+      "text": "Намерено: предупреждението на инвеститора",
+      "source": "144486e02b76b6"
+    },
+    "enterprise.achievement_pressure_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_pressure_route_event_1b.name": {
+      "text": "Намерено: предупреждението на инвеститора",
+      "source": "144486e02b76b6"
+    },
+    "enterprise.achievement_pressure_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_pressure_route_event_2a.name": {
+      "text": "Открито: предупреждението на инвеститора",
+      "source": "144486e02b76b6"
+    },
+    "enterprise.achievement_pressure_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този път.",
+      "source": "0b6ad9686a3b44"
+    },
+    "enterprise.achievement_pressure_route_event_2b.name": {
+      "text": "Открито: предупреждението на инвеститора",
+      "source": "144486e02b76b6"
+    },
+    "enterprise.campaign.description": {
+      "text": "Регистрация, клиенти, данъци, фактури, наемане на служители, конкуренция, обществени поръчки, растеж, продажба и провал — българският малък бизнес в драматизиран вид.",
+      "source": "0b3154127b018e"
+    },
+    "enterprise.campaign.title": {
+      "text": "Предприятие",
+      "source": "1b608aa8ea68d7"
+    },
+    "enterprise.company_route_1.listen": {
+      "text": "Обяснете докога ще стигнат парите и наемайте внимателно",
+      "source": "00f67de5e66d5a"
+    },
+    "enterprise.company_route_1.push": {
+      "text": "Наемете трима души, за да наберете скорост",
+      "source": "04317bb0e4aaa9"
+    },
+    "enterprise.company_route_1.text": {
+      "text": "Наемането дори на един човек означава ведомости за заплати, правила, оборудване и държавен портал, който очевидно предпочита вчерашния браузър, а може би и вчерашното правителство.",
+      "source": "0ff8e0d779a408"
+    },
+    "enterprise.company_route_2.improvise": {
+      "text": "Подайте възможно най-смелата оферта",
+      "source": "096a621fa3fc5a"
+    },
+    "enterprise.company_route_2.prepare": {
+      "text": "Разбийте поръчката на списък със задачи",
+      "source": "09b7042fd91076"
+    },
+    "enterprise.company_route_2.text": {
+      "text": "Конкурент привлича най-обещаващия Ви потенциален клиент, докато екипът Ви е зает да възстановява сървъра на първия Ви клиент.",
+      "source": "15541bfadfd2e3"
+    },
+    "enterprise.company_route_3.favour": {
+      "text": "Поискайте ответната услуга",
+      "source": "117faca3fd4b17"
+    },
+    "enterprise.company_route_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "enterprise.company_route_3.steady": {
+      "text": "Използвайте подготвеното",
+      "source": "13e8862a2dd2e1"
+    },
+    "enterprise.company_route_3.text": {
+      "text": "Появява се обществена поръчка с кратък срок и папка с декларации, всяка от които изисква отделна декларация, потвърждаваща първата.",
+      "source": "112a412516c3af"
+    },
+    "enterprise.company_route_4.ending_best_employee_leaves_for_germany": {
+      "text": "За Мюнхен, с любов",
+      "source": "075046776daa5f"
+    },
+    "enterprise.company_route_4.ending_platform_company": {
+      "text": "Залогът с платформата",
+      "source": "19872c0cb20db1"
+    },
+    "enterprise.company_route_4.ending_platform_company_fail": {
+      "text": "Този завършек изисква повече подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "enterprise.company_route_4.ending_quietly_becomes_the_towns_biggest_employer": {
+      "text": "Никой не забеляза как стана",
+      "source": "1440668deb02d2"
+    },
+    "enterprise.company_route_4.ending_successful_company": {
+      "text": "Устойчивата компания",
+      "source": "03cb301a49ace1"
+    },
+    "enterprise.company_route_4.ending_tender_won_paperwork_lost": {
+      "text": "Вие спечелихте. Папката — не.",
+      "source": "1a003938616fd7"
+    },
+    "enterprise.company_route_4.text": {
+      "text": "Растежът вече е достатъчно реален, за да изисква избор: дисциплинирана компания, залог на платформа или навременна продажба, преди разрастването да се превърне в климатично явление.",
+      "source": "07ebf6eb207e20"
+    },
+    "enterprise.company_route_event_1.text": {
+      "text": "Денят внася своя собствена поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "enterprise.company_route_event_1a.proceed": {
+      "text": "Запазете анализа на срива",
+      "source": "0b6cb13e03dfaa"
+    },
+    "enterprise.company_route_event_1a.text": {
+      "text": "Внимателно подбраният нов служител пристига с по-силна връзка с клиент, отколкото обявата за работа някога е обещавала.",
+      "source": "05e38221f427dc"
+    },
+    "enterprise.company_route_event_1b.proceed": {
+      "text": "Обвинете публично хостинг доставчика",
+      "source": "1c52d1cd88319b"
+    },
+    "enterprise.company_route_event_1b.text": {
+      "text": "Третият нов служител пита — с право — кога се изплащат заплатите. Никой обаче още не е попитал счетоводството.",
+      "source": "1ed59cde78144a"
+    },
+    "enterprise.company_route_event_2.text": {
+      "text": "Предварително заложено прекъсване пристига точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "enterprise.company_route_event_2a.proceed": {
+      "text": "Повишете колегата, който удържа положението при срива",
+      "source": "11340c64606875"
+    },
+    "enterprise.company_route_event_2a.text": {
+      "text": "Вашият анализ на срива, колкото и да е странно, печели пълното доверие на оценителя по държавската поръчка в техническата Ви компетентност.",
+      "source": "14957e953125a8"
+    },
+    "enterprise.company_route_event_2b.proceed": {
+      "text": "Срещнете се насаме със заинтересования купувач",
+      "source": "1e7498c9778f08"
+    },
+    "enterprise.company_route_event_2b.text": {
+      "text": "Сривът на сървъра започва единайсет минути преди подаването и приключва дванайсет минути след него — интервал, който всички се съгласяват повече да не обсъждат.",
+      "source": "15f5326477cf15"
+    },
+    "enterprise.consultant_route_1.listen": {
+      "text": "Попитайте какво означава успех, преди да назовете цена",
+      "source": "0b57eedb956405"
+    },
+    "enterprise.consultant_route_1.push": {
+      "text": "Обещайте всичко от списъка с желания",
+      "source": "12ea4813c1ee4a"
+    },
+    "enterprise.consultant_route_1.text": {
+      "text": "Първият Ви клиент иска оферта до петък, отстъпка до четвъртък и пълната Ви увереност веднага — за предпочитане преди първите две.",
+      "source": "04faf25da01d89"
+    },
+    "enterprise.consultant_route_2.improvise": {
+      "text": "Отговорете по памет още тази вечер",
+      "source": "0ca53f34772c3e"
+    },
+    "enterprise.consultant_route_2.prepare": {
+      "text": "Обадете се на счетоводителя, преди да отговорите",
+      "source": "144ae1b2c6d0b1"
+    },
+    "enterprise.consultant_route_2.text": {
+      "text": "Фактурата е приета за секунди и тихомълком е насрочена за плащане след точно шейсет дни, съгласно „стандартната фирмена политика“.",
+      "source": "0a4a897b1794bb"
+    },
+    "enterprise.consultant_route_3.favour": {
+      "text": "Поискайте услугата, която си заслужихте",
+      "source": "117faca3fd4b17"
+    },
+    "enterprise.consultant_route_3.favour_fail": {
+      "text": "Никой още не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "enterprise.consultant_route_3.steady": {
+      "text": "Използвайте подготвеното",
+      "source": "13e8862a2dd2e1"
+    },
+    "enterprise.consultant_route_3.text": {
+      "text": "Писмо от данъчните учтиво иска разяснение за доход, който, строго погледнато, още не се е превърнал в пари.",
+      "source": "020abe8486c55d"
+    },
+    "enterprise.consultant_route_4.ending_accountant_becomes_indispensable": {
+      "text": "Истинският основател се оказа счетоводителят",
+      "source": "01f5e5d3107668"
+    },
+    "enterprise.consultant_route_4.ending_agency": {
+      "text": "Предпазливата агенция",
+      "source": "1bd82f700ff216"
+    },
+    "enterprise.consultant_route_4.ending_becomes_an_influencer_by_accident": {
+      "text": "Личен бранд по неволя",
+      "source": "16ce723371f239"
+    },
+    "enterprise.consultant_route_4.ending_becomes_an_influencer_by_accident_fail": {
+      "text": "За този финал е нужна още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "enterprise.consultant_route_4.ending_client_disappears_owing_two_invoices": {
+      "text": "Изпари се. Професионално.",
+      "source": "0c05586375b8e7"
+    },
+    "enterprise.consultant_route_4.ending_consultant": {
+      "text": "Независимият консултант",
+      "source": "00217b6c6f2599"
+    },
+    "enterprise.consultant_route_4.text": {
+      "text": "Консултантската практика вече може съзнателно да остане малка, да прерасне в агенция или да се изтощи, докато демонстрира успех, до който още не е стигнала.",
+      "source": "1fccb31c0c16d3"
+    },
+    "enterprise.consultant_route_event_1.text": {
+      "text": "Денят внася свой анекс.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "enterprise.consultant_route_event_1a.proceed": {
+      "text": "Дръжте подписания обхват на работата до фактурата",
+      "source": "0bebcba20d570e"
+    },
+    "enterprise.consultant_route_event_1a.text": {
+      "text": "Клиентът сам маха половината желания от списъка и се доверява много повече на по-скромното, честно обещание.",
+      "source": "1b4fe3a863d10d"
+    },
+    "enterprise.consultant_route_event_1b.proceed": {
+      "text": "Приемете, че добрата воля ще уреди обхвата на работата",
+      "source": "1b1ac64a267c06"
+    },
+    "enterprise.consultant_route_event_1b.text": {
+      "text": "Конкурент предлага по-ниска цена, като тихомълком изключва самата работа от нея.",
+      "source": "027e3585a1c336"
+    },
+    "enterprise.consultant_route_event_2.text": {
+      "text": "Заложеното прекъсване се появява по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "enterprise.consultant_route_event_2a.proceed": {
+      "text": "Поискайте препоръка от клиента",
+      "source": "16165d219222af"
+    },
+    "enterprise.consultant_route_event_2a.text": {
+      "text": "Писмото от данъчните се оказва рутинно; счетоводителят намира правилното поле за отметка за по-малко от час, видимо отегчен от цялата работа.",
+      "source": "1b640d0859d744"
+    },
+    "enterprise.consultant_route_event_2b.proceed": {
+      "text": "Приемете следващия проект без много шум",
+      "source": "07922db20fb090"
+    },
+    "enterprise.consultant_route_event_2b.text": {
+      "text": "Появява се лош отзив — за фирма със същото име и, слава богу, една различна запетая.",
+      "source": "11736827f66177"
+    },
+    "enterprise.ending_accountant_becomes_indispensable.text": {
+      "text": "Истинският основател беше счетоводителката\n\nНеусетно осъзнавате, че фирмата е преживяла три случая на косъм от катастрофа единствено благодарение на изключително способна счетоводителка. Увеличавате нейната заплата, преди да увеличите своята.",
+      "source": "0736c6516d5354"
+    },
+    "enterprise.ending_agency.text": {
+      "text": "Предпазливата агенция\n\nДоверието на първия клиент води до препоръка, после до екип, после до бизнес, който издържа дори когато наистина си вземете почивен ден.",
+      "source": "1fd69aeaf90dd3"
+    },
+    "enterprise.ending_audit_clears_you_publicly.text": {
+      "text": "Черно на бяло: всичко е чисто\n\nОдитът не само снема всички съмнения от Вас, но и, колкото и да е странно, повишава доверието във фирмата — оказва се, че „проверени и без забележки“ продава по-добре от всяка реклама, за която някога сте плащали.",
+      "source": "1493348d2049bf"
+    },
+    "enterprise.ending_bankruptcy.text": {
+      "text": "Постоянното перо\n\nДългът се оказва единственият останал редовен клиент. Затваряте фирмата и запазвате само уроците, за които не можете да издадете фактура.",
+      "source": "04fd261e925142"
+    },
+    "enterprise.ending_becomes_an_influencer_by_accident.text": {
+      "text": "Личен бранд по случайност\n\nТирадата, която публикувате за културата на фактурирането, става умерен хит в местните бизнес среди. Вече имате повече последователи, отколкото клиенти, и смущаващо много лични съобщения с молба за „само една бърза услуга“.",
+      "source": "0cb058a502afcc"
+    },
+    "enterprise.ending_best_employee_leaves_for_germany.text": {
+      "text": "За Мюнхен, с любов\n\nНай-добрият Ви инженер дава двумесечно предизвестие, стиска Ви здраво ръката и Ви показва оферта за работа в Мюнхен с тройна заплата. Не можете дори да се ядосате — и Вие бихте приели.",
+      "source": "099c5b0f610089"
+    },
+    "enterprise.ending_client_disappears_owing_two_invoices.text": {
+      "text": "Пълно мълчание, строго служебно\n\nНай-добрият Ви клиент спира да отговаря след втората фактура. Справката в търговския регистър показва, че фирмата още съществува и още работи — явно просто вече не с Вас.",
+      "source": "18c564fe0f61ce"
+    },
+    "enterprise.ending_consultant.text": {
+      "text": "Самостоятелна практика\n\nКалендарът се запълва, фактурите се плащат, а фирмата остава точно толкова малка, че още да се познава в огледалото.",
+      "source": "16404205fbe75e"
+    },
+    "enterprise.ending_investor_takes_over_completely.text": {
+      "text": "Спасение, после смяна\n\nУсловията на инвеститора звучат приятелски чак до заседанието на борда, на което разбирате, че „стратегическото преструктуриране“ се отнася лично за Вас. Фирмата оцелява. Кариерата Ви — не.",
+      "source": "0fce72d6543aca"
+    },
+    "enterprise.ending_one_more_loan_actually_works.text": {
+      "text": "Заемът, който не биваше да сработи\n\nПротивно на всяка разумна прогноза, един последен заем осигурява точно толкова време, че плащането от един клиент по щастлива случайност да пристигне първо. Никой, включително и Вие, не препоръчва това като стратегия.",
+      "source": "19de681c9193c2"
+    },
+    "enterprise.ending_platform_company.text": {
+      "text": "Залогът с платформата\n\nПревръщате повтарящата се работа за клиенти в истински продукт. Планът за развитие става все по-дълъг, а за пръв път — и маржовете все по-големи.",
+      "source": "07486f937bbfcf"
+    },
+    "enterprise.ending_quietly_becomes_the_towns_biggest_employer.text": {
+      "text": "Никой не забеляза как стана\n\nС внимателния подбор на хора и постоянните договори фирмата става най-големият работодател в квартала, без нито един драматичен поврат. Кметът Ви кани да откриете коледния базар.",
+      "source": "1552106bf636e3"
+    },
+    "enterprise.ending_sale.text": {
+      "text": "Продажба навреме\n\nПредупреждението Ви помага да разпознаете справедлива оферта, преди отчаянието да определи цената. Подписвате и за пръв път плащате на всички.",
+      "source": "0741dc4603f2f5"
+    },
+    "enterprise.ending_successful_company.text": {
+      "text": "Устойчивата фирма\n\nПриходите, процесите и хората най-сетне започват да се подкрепят взаимно. Растежът престава да прилича на падане нагоре.",
+      "source": "1a9039a8a9b450"
+    },
+    "enterprise.ending_tender_won_paperwork_lost.text": {
+      "text": "Спечелихте. Папката — не.\n\nСпечелвате търга безапелационно. Една-единствена липсваща декларация — на страница четиринадесет от деветнадесет — води до отстраняване на офертата заради формалност, открита три седмици по-късно, когато срокът за обжалване отдавна е изтекъл.",
+      "source": "13c8f764716f39"
+    },
+    "enterprise.pressure_route_1.listen": {
+      "text": "Кажете на доставчика точно кога ще получи плащането",
+      "source": "0c5e03b0a43f48"
+    },
+    "enterprise.pressure_route_1.push": {
+      "text": "Вземете заем тихомълком и продължете",
+      "source": "1919e10e41ec84"
+    },
+    "enterprise.pressure_route_1.text": {
+      "text": "Закъсняло плащане Ви принуждава да избирате между доверието на доставчика, изплащането на заплатите и тихомълком да решите, че салдото по сметката е въпрос на дизайн.",
+      "source": "00e5604fd6cdfe"
+    },
+    "enterprise.pressure_route_2.improvise": {
+      "text": "Подпишете, преди клиентът да се разколебае",
+      "source": "00cf9bcdd6c471"
+    },
+    "enterprise.pressure_route_2.prepare": {
+      "text": "Пресметнете цената на ексклузивността",
+      "source": "1188669acd7fab"
+    },
+    "enterprise.pressure_route_2.text": {
+      "text": "В една и съща сутрин пристига уведомление за одит, а клиент, паднал Ви от небето, предлага сделка с неправдоподобни мащаби.",
+      "source": "0fe54a07c1e4fd"
+    },
+    "enterprise.pressure_route_3.favour": {
+      "text": "Поискайте да Ви върнат услугата",
+      "source": "117faca3fd4b17"
+    },
+    "enterprise.pressure_route_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "enterprise.pressure_route_3.steady": {
+      "text": "Използвайте подготвеното",
+      "source": "13e8862a2dd2e1"
+    },
+    "enterprise.pressure_route_3.text": {
+      "text": "Клиентът, паднал Ви от небето, настоява за ексклузивност, а инвеститор предлага спасение при условия, формулирани подозрително дружелюбно.",
+      "source": "0080381e23b87f"
+    },
+    "enterprise.pressure_route_4.ending_audit_clears_you_publicly": {
+      "text": "Оправданието влиза в протокола",
+      "source": "1ae7f274da51de"
+    },
+    "enterprise.pressure_route_4.ending_audit_clears_you_publicly_fail": {
+      "text": "За този финал е нужна по-сериозна подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "enterprise.pressure_route_4.ending_bankruptcy": {
+      "text": "Вечното перо в баланса",
+      "source": "15ae40dcdb4ed1"
+    },
+    "enterprise.pressure_route_4.ending_investor_takes_over_completely": {
+      "text": "Първо спасение, после смяна",
+      "source": "1b1effb3d001dc"
+    },
+    "enterprise.pressure_route_4.ending_one_more_loan_actually_works": {
+      "text": "Заемът, който не би трябвало да проработи",
+      "source": "05d29cfde56589"
+    },
+    "enterprise.pressure_route_4.ending_sale": {
+      "text": "Продажба тъкмо навреме",
+      "source": "1c96e67c0a5b18"
+    },
+    "enterprise.pressure_route_4.text": {
+      "text": "Паричният поток вече произнесе присъда. Можете да продадете фирмата, да я закриете без задължения или да теглите още заеми, докато оптимизмът официално стане счетоводна категория.",
+      "source": "0d662197a27eda"
+    },
+    "enterprise.pressure_route_event_1.text": {
+      "text": "И денят внася своя поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "enterprise.pressure_route_event_1a.proceed": {
+      "text": "Запазете предупредителния имейл от инвеститора",
+      "source": "1e6f851f22dabb"
+    },
+    "enterprise.pressure_route_event_1a.text": {
+      "text": "Доставчикът Ви дава цели две седмици отсрочка: оказва се, че честността върши работа и като кредитна линия.",
+      "source": "03eaa92fa7ec31"
+    },
+    "enterprise.pressure_route_event_1b.proceed": {
+      "text": "Похарчете веднага депозита от клиента, паднал Ви от небето",
+      "source": "0db867cf436a72"
+    },
+    "enterprise.pressure_route_event_1b.text": {
+      "text": "Мостовият заем пристига часове преди изплащането на заплатите и започва да трупа лихва буквално на секундата.",
+      "source": "1700343ab3e5b8"
+    },
+    "enterprise.pressure_route_event_2.text": {
+      "text": "Предвиденото прекъсване настъпва точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "enterprise.pressure_route_event_2a.proceed": {
+      "text": "Поканете оферти за придобиване",
+      "source": "08367452911209"
+    },
+    "enterprise.pressure_route_event_2a.text": {
+      "text": "Одитът открива грешка в подадените документи, а не измама — и предупредителният имейл доказва точно кога сте я поправили.",
+      "source": "1a57a3887a992e"
+    },
+    "enterprise.pressure_route_event_2b.proceed": {
+      "text": "Изтеглете още един, последен спешен заем",
+      "source": "1900ddc79bb0b9"
+    },
+    "enterprise.pressure_route_event_2b.text": {
+      "text": "Клиентът, който Ви донесе късмет, замразява проекта точно след като с аванса му вече сте наели трима нови служители.",
+      "source": "0093f1ab1a38d7"
+    },
+    "enterprise.starting_a_business.choice_ask_who_invited_them": {
+      "text": "Изградете фирмата, преди инспекторите да се върнат",
+      "source": "022fb5afd68d57"
+    },
+    "enterprise.starting_a_business.choice_hide": {
+      "text": "Скрийте се от инспекторите и тръгнете да търсите пари",
+      "source": "03f2d8501fad25"
+    },
+    "enterprise.starting_a_business.choice_offer_coffee": {
+      "text": "Запазете фирмата малка и спечелете първия си клиент",
+      "source": "1abcfc26a4d013"
+    },
+    "enterprise.starting_a_business.choice_pretend_business_never_opened": {
+      "text": "Избягвайте инспекторите и се съсредоточете върху парите",
+      "source": "04209c1d6f0ca6"
+    },
+    "enterprise.starting_a_business.text": {
+      "text": "Фирмата Ви е официално регистрирана — с чисто нов ЕИК, банкова сметка и фирмен печат, за който с леко разочарование научавате, че вече не е задължителен. Първите ѝ посетители са НАП, Инспекцията по труда и Здравната инспекция. Никой от тях не е клиент.",
+      "source": "1e7e1e7bc14d2b"
+    },
+    "enterprise.var_connections.label": {
+      "text": "Репутация",
+      "source": "0e381644a3189e"
+    },
+    "enterprise.var_preparation.label": {
+      "text": "Финансов буфер",
+      "source": "0f691525ea13a8"
+    },
+    "enterprise.var_pressure.label": {
+      "text": "Натиск върху паричния поток",
+      "source": "1f542fbd795c04"
+    }
+  }
+}

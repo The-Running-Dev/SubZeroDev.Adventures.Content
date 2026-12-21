@@ -1,0 +1,543 @@
+{
+  "$comment": "Machine translation of bulgaria-driving 2.0.0 into bg by gpt-6-sol (codex). Not reviewed. Authored text in translations/authored/bulgaria-driving.bg.json wins.",
+  "origin": "machine",
+  "model": "gpt-6-sol",
+  "entries": {
+    "$catalog.contentNotice": {
+      "text": "Истории за опасно шофиране, срещи с полицията, повреди, шеги с леки намеци за подкупи и финансови загуби.",
+      "source": "0c4d9668d0c4ce"
+    },
+    "$catalog.description": {
+      "text": "Прегледи на ГТП, механици, които поставят диагноза по слух, патрули на КАТ, планински проходи, опашки за газ и един употребяван автомобил с мнение по всеки въпрос.",
+      "source": "068d2c6e3cea14"
+    },
+    "$catalog.duration": {
+      "text": "10–15 мин на маршрут",
+      "source": "126948cbe5f522"
+    },
+    "$catalog.title": {
+      "text": "Шофиране",
+      "source": "1ac35aaeddb03c"
+    },
+    "driving.achievement_escape_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_escape_route_event_1a.name": {
+      "text": "Открито: визитката на шофьора на пътна помощ",
+      "source": "05e2507d4b0a98"
+    },
+    "driving.achievement_escape_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_escape_route_event_1b.name": {
+      "text": "Открито: визитката на шофьора на пътна помощ",
+      "source": "05e2507d4b0a98"
+    },
+    "driving.achievement_escape_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_escape_route_event_2a.name": {
+      "text": "Открито: визитката на шофьора на пътна помощ",
+      "source": "05e2507d4b0a98"
+    },
+    "driving.achievement_escape_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_escape_route_event_2b.name": {
+      "text": "Открито: визитката на шофьора на пътна помощ",
+      "source": "05e2507d4b0a98"
+    },
+    "driving.achievement_repair_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_repair_route_event_1a.name": {
+      "text": "Открито: доверието на механика",
+      "source": "04496b322aa1bc"
+    },
+    "driving.achievement_repair_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_repair_route_event_1b.name": {
+      "text": "Открито: доверието на механика",
+      "source": "04496b322aa1bc"
+    },
+    "driving.achievement_repair_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_repair_route_event_2a.name": {
+      "text": "Открито: доверието на механика",
+      "source": "04496b322aa1bc"
+    },
+    "driving.achievement_repair_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_repair_route_event_2b.name": {
+      "text": "Открито: доверието на механика",
+      "source": "04496b322aa1bc"
+    },
+    "driving.achievement_road_route_event_1a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_road_route_event_1a.name": {
+      "text": "Открито: полицейското предупреждение",
+      "source": "1f6619449e70e2"
+    },
+    "driving.achievement_road_route_event_1b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_road_route_event_1b.name": {
+      "text": "Открито: полицейското предупреждение",
+      "source": "1f6619449e70e2"
+    },
+    "driving.achievement_road_route_event_2a.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_road_route_event_2a.name": {
+      "text": "Открито: полицейското предупреждение",
+      "source": "1f6619449e70e2"
+    },
+    "driving.achievement_road_route_event_2b.description": {
+      "text": "Открийте незадължителна страница по този маршрут.",
+      "source": "0b6ad9686a3b44"
+    },
+    "driving.achievement_road_route_event_2b.name": {
+      "text": "Открито: полицейското предупреждение",
+      "source": "1f6619449e70e2"
+    },
+    "driving.campaign.description": {
+      "text": "Стикери от технически преглед, доверие в майстора, полиция, паркиране, време, части, пътна помощ и една кола с мнение по всеки въпрос — националната връзка на България с автомобила, превърната в драма.",
+      "source": "105ce18f341246"
+    },
+    "driving.campaign.title": {
+      "text": "Шофиране",
+      "source": "1ac35aaeddb03c"
+    },
+    "driving.driving.choice_ask_another_opinion": {
+      "text": "Потърсете второ мнение и го проверете на пътя",
+      "source": "1803265a62d86e"
+    },
+    "driving.driving.choice_believe_him": {
+      "text": "Повярвайте му и съставете план за ремонта",
+      "source": "19a9bd536bfb76"
+    },
+    "driving.driving.choice_ignore_warning": {
+      "text": "Пренебрегнете предупреждението и планирайте как да се измъкнете",
+      "source": "0f46b30c8c35e0"
+    },
+    "driving.driving.choice_turn_up_music": {
+      "text": "Усилете музиката и потеглете",
+      "source": "0c603d671aa6bb"
+    },
+    "driving.driving.text": {
+      "text": "Минавате ГТП благодарение на четири минути и един разбран техник. Пет минути по-късно таблото светва като трапеза на имен ден. Майсторът казва, че „така си беше“ — което, юридически погледнато, е диагноза.",
+      "source": "12d21d776b18c1"
+    },
+    "driving.ending_abandoned_project.text": {
+      "text": "Изоставеният проект\n\nПредавате ключовете и се прибирате пеша с чувство на лекота, каквото не сте изпитвали от месеци.",
+      "source": "13c51c0e8da6b8"
+    },
+    "driving.ending_became_a_taxi.text": {
+      "text": "Втора кариера, без лиценз\n\nСъсед Ви предлага добри пари за случайни курсове до летището. След месец колата вече има твърда тарифа, редовни клиенти и мнение кой терминал е по-бърз.",
+      "source": "0e4ba84fe4afcc"
+    },
+    "driving.ending_car_becomes_local_legend.text": {
+      "text": "Проходът Ви помни\n\nВестта за преминаването през бурята стига до всяко крайпътно кафене междутук и Казанлък. Непознати вече разпознават колата, преди да разпознаят Вас.",
+      "source": "1f19c6a73818ee"
+    },
+    "driving.ending_collector_item.text": {
+      "text": "Колекционер по случайност\n\nОказва се, че полицейското предупреждение потвърждава рядката версия на модела. Това, което вчера беше просто старо, за една нощ става колекционерска ценност.",
+      "source": "122d85df6ead8c"
+    },
+    "driving.ending_endless_repairs.text": {
+      "text": "Вечният ремонт\n\nВсеки отстранен шум разкрива по-тих шум под него. Научавате се да разпределяте бюджета според честотата на звука — като съвсем малък оркестър.",
+      "source": "01379635a004a0"
+    },
+    "driving.ending_impounded_at_the_border.text": {
+      "text": "Задържани на Капитан Андреево\n\nМитничар хвърля дълъг поглед на документите, още по-дълъг на колата и Ви насочва към специална лента за автомобили с „интересна история“. Пропускате ферибота, срещата и по-голямата част от оптимизма си.",
+      "source": "0b993b77605fec"
+    },
+    "driving.ending_insurance_fraud_temptation.text": {
+      "text": "Предложението, което не приехте. Почти.\n\nМъж на паркинга тихо подхвърля, че колата може да „претърпи катастрофа“ на по-изгодно място. Отказвате. Колата, обидена от принципа, така или иначе се поврежда — безплатно, напук.",
+      "source": "09f6e2ded95abc"
+    },
+    "driving.ending_mechanic_becomes_family.text": {
+      "text": "Вече сте почти роднини\n\nМайсторът започва да Ви звъни по ракиено време, за да Ви докладва за колата, без да сте питали. Канят Ви на сватбата на дъщеря му. След това колата някак върви по-добре.",
+      "source": "06bdc03786d802"
+    },
+    "driving.ending_one_more_repair_actually_works.text": {
+      "text": "Чукът, преосмислен\n\nВъпреки всички съвети, които сте си давали, одобрявате един последен ремонт. Той проработва. Просто проработва, тихо и кротко, а Вие шофирате към дома и се чудите какво точно научихте от всичко това.",
+      "source": "053f8419f3197c"
+    },
+    "driving.ending_reliable_car.text": {
+      "text": "Надеждната кола\n\nПали през зимата, спира по команда и не иска от Вас нищо по-драматично от гориво.",
+      "source": "1f80330540b34a"
+    },
+    "driving.ending_scrapped_for_parts.text": {
+      "text": "Разпределена сред живите\n\nТърговецът на скрап я разглобява с видимо уважение. До година виждате страничното ѝ огледало на такси, седалките ѝ в гаражен диван, а клаксона ѝ — без съмнение — на трактор.",
+      "source": "1e8dd29d4a49c4"
+    },
+    "driving.ending_sold_car.text": {
+      "text": "Продадена преди залез\n\nОписвате честно всеки дефект. Купувачът ги нарича характер и въпреки това превежда парите.",
+      "source": "0adbe1bdd79bc3"
+    },
+    "driving.ending_sold_to_a_tourist.text": {
+      "text": "Някак си я купи германец\n\nПред кафене във Велико Търново турист се възхищава на „характера“ на колата и плаща в брой на място — без въпроси и без пробно шофиране. Не му разваляте оптимизма.",
+      "source": "16fd3e8502530a"
+    },
+    "driving.ending_the_part_never_arrives.text": {
+      "text": "Още чакате частта от Радо\n\nРадо се кълне, че е напуснала склада във вторник. Оттогава минаха няколко вторника. Колата стои под брезент — технически проект, духовно паметник.",
+      "source": "08e5c80b580b47"
+    },
+    "driving.ending_trusting_the_mechanic.text": {
+      "text": "Доверете се на чука\n\nПървият Ви майстор купува проекта, оправя го с един решителен удар с нещо и отказва да обясни с какво.",
+      "source": "1c424311e98afa"
+    },
+    "driving.escape_route_1.listen": {
+      "text": "Следвайте внимателните напътствия на съседа",
+      "source": "1f67f565c50b89"
+    },
+    "driving.escape_route_1.push": {
+      "text": "Качете се решително на бордюра",
+      "source": "0c2687e6197cc5"
+    },
+    "driving.escape_route_1.text": {
+      "text": "Паркомястото се стеснява около колата, докато петима съседи Ви упътват от пет напълно несъвместими посоки.",
+      "source": "1274f8977e4b88"
+    },
+    "driving.escape_route_2.improvise": {
+      "text": "Първо се обадете на застрахователя",
+      "source": "1f4f75f2a914b0"
+    },
+    "driving.escape_route_2.prepare": {
+      "text": "Вземете визитката на шофьора на пътната помощ",
+      "source": "17a43ce535b10b"
+    },
+    "driving.escape_route_2.text": {
+      "text": "На половината път до пазара предупредителната лампа се превръща в предупредителен шум, а някъде край околовръстното — в предупредителна миризма.",
+      "source": "09ca00a850e250"
+    },
+    "driving.escape_route_3.favour": {
+      "text": "Поискайте услугата, която Ви дължат",
+      "source": "117faca3fd4b17"
+    },
+    "driving.escape_route_3.favour_fail": {
+      "text": "Засега никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "driving.escape_route_3.steady": {
+      "text": "Използвайте това, което сте подготвили",
+      "source": "13e8862a2dd2e1"
+    },
+    "driving.escape_route_3.text": {
+      "text": "Репатракът пристига с невъзмутимото спокойствие на шофьор, който вече е срещал точно тази кола.",
+      "source": "0c0b0aea675bd5"
+    },
+    "driving.escape_route_4.ending_abandoned_project": {
+      "text": "Изоставеният проект",
+      "source": "0e910368762968"
+    },
+    "driving.escape_route_4.ending_insurance_fraud_temptation": {
+      "text": "Предложението, което общо взето отказахте",
+      "source": "04ea92cc334df7"
+    },
+    "driving.escape_route_4.ending_one_more_repair_actually_works": {
+      "text": "Преосмисляне на чука",
+      "source": "1a32442d82a487"
+    },
+    "driving.escape_route_4.ending_one_more_repair_actually_works_fail": {
+      "text": "За този край Ви трябва повече подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "driving.escape_route_4.ending_scrapped_for_parts": {
+      "text": "Разпределена между живите",
+      "source": "1b03a63aa8d35d"
+    },
+    "driving.escape_route_4.ending_trusting_the_mechanic": {
+      "text": "Доверете се на чука",
+      "source": "123acd93e0dd26"
+    },
+    "driving.escape_route_4.text": {
+      "text": "В автоморгата застрахователят, купувач от сайт за обяви и търговецът на скрап предлагат три съвсем искрено различни определения за стойност.",
+      "source": "0eb66bd2188bb0"
+    },
+    "driving.escape_route_event_1.text": {
+      "text": "Денят внася своя поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "driving.escape_route_event_1a.proceed": {
+      "text": "Запазете бележката за паркиране",
+      "source": "0c1950bba06642"
+    },
+    "driving.escape_route_event_1a.text": {
+      "text": "Бележката доказва, че вчера паркирането на това място е било законно — оказва се, най-силното доказателство за законност, което тази улица признава.",
+      "source": "01b775c529e818"
+    },
+    "driving.escape_route_event_1b.proceed": {
+      "text": "Тръгнете си, преди някой да остави бележка",
+      "source": "010917af82a423"
+    },
+    "driving.escape_route_event_1b.text": {
+      "text": "Едно огледало се сдобива със спретнат белег, а съседът — с цяла непоклатима теория как се е появил.",
+      "source": "0f2639953cc64e"
+    },
+    "driving.escape_route_event_2.text": {
+      "text": "Заложеното прекъсване пристига точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "driving.escape_route_event_2a.proceed": {
+      "text": "Поискайте последна оферта за ремонта",
+      "source": "1064e5cc4f47cd"
+    },
+    "driving.escape_route_event_2a.text": {
+      "text": "Шофьорът на пътната помощ познава застрахователен оценител, който вдига още при първото позвъняване — малко чудо, което никой не споменава втори път.",
+      "source": "058daff6b819a8"
+    },
+    "driving.escape_route_event_2b.proceed": {
+      "text": "Пуснете обява за колата като проект",
+      "source": "0a1baf2a5d8c2a"
+    },
+    "driving.escape_route_event_2b.text": {
+      "text": "Онлайн обявата получава деветнайсет предложения и всяко започва с „крайна цена?“",
+      "source": "04aedf7ccb6a93"
+    },
+    "driving.repair_route_1.listen": {
+      "text": "Помолете механика да постави безопасността на първо място",
+      "source": "100cdfa9dd6e93"
+    },
+    "driving.repair_route_1.push": {
+      "text": "Одобрете всички ремонти наведнъж",
+      "source": "190884695d8c1f"
+    },
+    "driving.repair_route_1.text": {
+      "text": "Механикът Ви подава написана на ръка поръчка за ремонт в три части: първо спирачките, после загадъчният шум, а достойнството Ви — когато пристигнат частите от Пловдив.",
+      "source": "1f69df64faf28f"
+    },
+    "driving.repair_route_2.improvise": {
+      "text": "Поръчайте частите, преди да проверите застрахователната полица",
+      "source": "0739673a814938"
+    },
+    "driving.repair_route_2.prepare": {
+      "text": "Платете застраховката, преди да поръчате части",
+      "source": "0e8be6844d98f9"
+    },
+    "driving.repair_route_2.text": {
+      "text": "Застраховката и данъкът на колата са на съседни гишета, чиито обедни почивки се застъпват с подозрителна, може би умишлена точност.",
+      "source": "02ddc519a3e781"
+    },
+    "driving.repair_route_3.favour": {
+      "text": "Потърсете услугата, която Ви дължат",
+      "source": "117faca3fd4b17"
+    },
+    "driving.repair_route_3.favour_fail": {
+      "text": "Засега никой не Ви дължи такава услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "driving.repair_route_3.steady": {
+      "text": "Използвайте това, което сте подготвили",
+      "source": "13e8862a2dd2e1"
+    },
+    "driving.repair_route_3.text": {
+      "text": "Търговец на авточасти открива точно нужния компонент в склад, описан единствено като „след кръговото, питайте за Радо“.",
+      "source": "030817b3e10ebd"
+    },
+    "driving.repair_route_4.ending_endless_repairs": {
+      "text": "Вечният ремонт",
+      "source": "012ddc0613d221"
+    },
+    "driving.repair_route_4.ending_mechanic_becomes_family": {
+      "text": "Вече сте почти роднини",
+      "source": "1e7d0e8f1e8373"
+    },
+    "driving.repair_route_4.ending_reliable_car": {
+      "text": "Надеждната кола",
+      "source": "0d70852c9b8330"
+    },
+    "driving.repair_route_4.ending_sold_to_a_tourist": {
+      "text": "Купи я германец. Някак си.",
+      "source": "1aed69279cbfdf"
+    },
+    "driving.repair_route_4.ending_sold_to_a_tourist_fail": {
+      "text": "За този финал е нужна още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "driving.repair_route_4.ending_the_part_never_arrives": {
+      "text": "Още чакаме частта от Радо",
+      "source": "0867af3a349327"
+    },
+    "driving.repair_route_4.text": {
+      "text": "Колата отново е на подемника за окончателната присъда: да я възстановите както трябва, да продължите да се пазарите с ентропията или да признаете, че проектът вече Ви притежава.",
+      "source": "12c1848959425e"
+    },
+    "driving.repair_route_event_1.text": {
+      "text": "Денят внася своя поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "driving.repair_route_event_1a.proceed": {
+      "text": "Запазете протокола от прегледа",
+      "source": "105eff2c94a889"
+    },
+    "driving.repair_route_event_1a.text": {
+      "text": "Протоколът от прегледа доказва, че предупредителната лампа е светнала след теста — и Ви спечелва необичайно почтително свиване на рамене от инспектора.",
+      "source": "01171a70995634"
+    },
+    "driving.repair_route_event_1b.proceed": {
+      "text": "Доверете се на временното мълчание на таблото",
+      "source": "0bdc0165411605"
+    },
+    "driving.repair_route_event_1b.text": {
+      "text": "Лампата изгасва сама и Ви осигурява шест часа измамен, блажен покой.",
+      "source": "183eb9959625d4"
+    },
+    "driving.repair_route_event_2.text": {
+      "text": "Заложеното прекъсване идва точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "driving.repair_route_event_2a.proceed": {
+      "text": "Следвайте указанията до склада на Радо",
+      "source": "10125c2ecb676d"
+    },
+    "driving.repair_route_event_2a.text": {
+      "text": "Радо познава майстора само по гласа и намира оригинална част, скрита под три умрели алтернатора.",
+      "source": "195165490b202a"
+    },
+    "driving.repair_route_event_2b.proceed": {
+      "text": "Вместо това купете почти същия компонент",
+      "source": "0d1eda66cc6ace"
+    },
+    "driving.repair_route_event_2b.text": {
+      "text": "Почти същата част пасва идеално, освен при една букса, от която зависи цялата кола.",
+      "source": "0fbb1ce14b1b61"
+    },
+    "driving.road_route_1.listen": {
+      "text": "Изслушайте указанията за пробното шофиране",
+      "source": "1e6d35493cf957"
+    },
+    "driving.road_route_1.push": {
+      "text": "Докажете, че първият монтьор греши",
+      "source": "183603d39cd631"
+    },
+    "driving.road_route_1.text": {
+      "text": "Втори монтьор поставя диагноза на времето, качеството на горивото и цялата Ви връзка с педала на газта.",
+      "source": "0965593895bad2"
+    },
+    "driving.road_route_2.improvise": {
+      "text": "Поспорете за значението на пътния знак",
+      "source": "1ccd95941b4616"
+    },
+    "driving.road_route_2.prepare": {
+      "text": "Запазете писменото предупреждение от полицая",
+      "source": "05d2360736d20f"
+    },
+    "driving.road_route_2.text": {
+      "text": "Дъждът превръща планинския проход в практически изпит, който никоя служба за издаване на книжки не би могла законно да проведе — някъде между Шипка и съжалението.",
+      "source": "1f8c5f466d3f1e"
+    },
+    "driving.road_route_3.favour": {
+      "text": "Поискайте услугата, която Ви дължат",
+      "source": "117faca3fd4b17"
+    },
+    "driving.road_route_3.favour_fail": {
+      "text": "Все още никой не Ви дължи тази услуга.",
+      "source": "17e0128df38cd4"
+    },
+    "driving.road_route_3.steady": {
+      "text": "Използвайте това, което сте подготвили",
+      "source": "13e8862a2dd2e1"
+    },
+    "driving.road_route_3.text": {
+      "text": "Полицията Ви спира до бензиностанция, където пропан-бутанът, бензинът и кафето някак си се редят на една и съща опашка.",
+      "source": "0cf7f4c6f70a5d"
+    },
+    "driving.road_route_4.ending_became_a_taxi": {
+      "text": "Втора кариера без лиценз",
+      "source": "0beb9b78e9cfb5"
+    },
+    "driving.road_route_4.ending_became_a_taxi_fail": {
+      "text": "За този завършек е нужна още подготовка.",
+      "source": "15718aa478d8f0"
+    },
+    "driving.road_route_4.ending_car_becomes_local_legend": {
+      "text": "Проходът Ви помни",
+      "source": "1052ff4545d6c8"
+    },
+    "driving.road_route_4.ending_collector_item": {
+      "text": "Колекционерство по неволя",
+      "source": "06e5342f9398fd"
+    },
+    "driving.road_route_4.ending_impounded_at_the_border": {
+      "text": "Задържане на Капитан Андреево",
+      "source": "01c8c5c38a1f2f"
+    },
+    "driving.road_route_4.ending_sold_car": {
+      "text": "Продадена преди залез",
+      "source": "0d7f81d0890174"
+    },
+    "driving.road_route_4.text": {
+      "text": "След бурята колата изглежда или доказала се, или получила прошка. На пазара разликата е съществена.",
+      "source": "08ecbf7352a170"
+    },
+    "driving.road_route_event_1.text": {
+      "text": "Денят внася и своя поправка.",
+      "source": "17fd2ff2ea9ba1"
+    },
+    "driving.road_route_event_1a.proceed": {
+      "text": "Проверете прогнозата и гумите",
+      "source": "0d56b1d4ed8f6d"
+    },
+    "driving.road_route_event_1a.text": {
+      "text": "Пробното шофиране разкрива разхлабен топлинен щит — евтин и почти обидно разочароващ отговор на шест месеца тревоги.",
+      "source": "03e46331f974ad"
+    },
+    "driving.road_route_event_1b.proceed": {
+      "text": "Доверете се на самоувереността на летните гуми",
+      "source": "05aa55784c8da9"
+    },
+    "driving.road_route_event_1b.text": {
+      "text": "Една дупка заглушава първоначалния шум и великодушно добавя два нови.",
+      "source": "1d685a613d1099"
+    },
+    "driving.road_route_event_2.text": {
+      "text": "Предварително заложеното прекъсване идва точно по график.",
+      "source": "0a70c9024f0f11"
+    },
+    "driving.road_route_event_2a.proceed": {
+      "text": "Заредете гориво преди прохода",
+      "source": "0d42092653862b"
+    },
+    "driving.road_route_event_2a.text": {
+      "text": "Пътният полицай забелязва бележката от техническия преглед, видимо омеква и препоръчва по-безопасен маршрут надолу.",
+      "source": "19925ddfbb561a"
+    },
+    "driving.road_route_event_2b.proceed": {
+      "text": "Следвайте табелата за по-евтина газ",
+      "source": "0e42e1b506ac59"
+    },
+    "driving.road_route_event_2b.text": {
+      "text": "Бензиностанцията с по-евтина газ работи, но картовият ѝ терминал днес „участва дистанционно“ — плаща се само в брой, а банкоматът е две села назад.",
+      "source": "02636e767667c8"
+    },
+    "driving.var_connections.label": {
+      "text": "Доверие в механика",
+      "source": "120c2f2ce467c8"
+    },
+    "driving.var_preparation.label": {
+      "text": "Надеждност на автомобила",
+      "source": "00764deea976e8"
+    },
+    "driving.var_pressure.label": {
+      "text": "Натиск за ремонт",
+      "source": "00f1bee0783b55"
+    }
+  }
+}
