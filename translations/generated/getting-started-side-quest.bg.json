@@ -1,0 +1,63 @@
+{
+  "$comment": "Machine translation of getting-started-side-quest 1.0.0 into bg by gpt-6-sol (codex). Not reviewed. Authored text in translations/authored/getting-started-side-quest.bg.json wins.",
+  "origin": "machine",
+  "model": "gpt-6-sol",
+  "entries": {
+    "$catalog.contentNotice": {
+      "text": "Самоосъзнати глупости. Няма реална опасност.",
+      "source": "168775dc62dc88"
+    },
+    "$catalog.description": {
+      "text": "Напълно ненужно кратко отклонение, добавено към „Първи стъпки“, за да докаже, че сглобяването на съдържание работи.",
+      "source": "0438cbea32186b"
+    },
+    "$catalog.duration": {
+      "text": "~30 секунди",
+      "source": "18b6509fb65b3f"
+    },
+    "$catalog.title": {
+      "text": "Първи стъпки: Странична мисия",
+      "source": "1bb2efd59cb678"
+    },
+    "gssq.achievement_off_the_beaten_graph.description": {
+      "text": "Натъкнахте се на съдържание, което дори не би трябвало да е тук. Значи платформата работи точно по замисъл.",
+      "source": "1ff3b549f5e619"
+    },
+    "gssq.achievement_off_the_beaten_graph.name": {
+      "text": "Извън утъпкания граф",
+      "source": "187d096b5ac80f"
+    },
+    "gssq.attach.what_was_that": {
+      "text": "—чакайте, какво беше това?",
+      "source": "08ce60b3f39e96"
+    },
+    "gssq.campaign.description": {
+      "text": "Напълно ненужно кратко отклонение, което доказва, че сглобяването на съдържание работи.",
+      "source": "08a1cba8eb338a"
+    },
+    "gssq.campaign.title": {
+      "text": "Първи стъпки: Странична мисия",
+      "source": "1bb2efd59cb678"
+    },
+    "gssq.side_quest_end.continue": {
+      "text": "Да се върнем към основното.",
+      "source": "0e0ee6a0709bb5"
+    },
+    "gssq.side_quest_end.text": {
+      "text": "Както и да е, докъде бяхме стигнали?",
+      "source": "0af189f8b7a2f3"
+    },
+    "gssq.side_quest_exit.text": {
+      "text": "Обратно към въведението.",
+      "source": "016fbcbd134b7d"
+    },
+    "gssq.side_quest_landing.proceed": {
+      "text": "Продължете въпреки това.",
+      "source": "162c8282419c1f"
+    },
+    "gssq.side_quest_landing.text": {
+      "text": "ОТКРИТА Е СТРАНИЧНА МИСИЯ.\n\nПояви се напълно ненужно кратко отклонение. То съществува само за да докаже, че сглобяването на съдържание работи — целият този възел и изборът, който Ви доведе дотук, се намират в отделен файл, присаден към кампанията, която играете. В оригиналния файл не е променено нищо.",
+      "source": "0238946d008e2d"
+    }
+  }
+}

@@ -8,6 +8,34 @@ Append-only. Newest at the top. The rejected alternatives are the point — with
 
 ---
 
+### 2026-12-21 — Publish translation sidecars in the Pages feed
+
+Context: the entry below left open how translations reach Adventures.
+Chosen: `build:site` writes `translations/<id>.<locale>.json` beside the campaigns, in the
+sidecar format Adventures already reads. The manifest is unchanged, so ServiceContract is too.
+An attached module's strings are repeated in its host's sidecar.
+Rejected: a sync script in Adventures (a manual copy after every publish); listing sidecars in the
+manifest (needs a contract change and nothing reads it).
+Reversibility: cheap while Adventures keeps its own copies as a fallback.
+
+---
+
+### 2026-12-21 — `translate` lives here; its output is committed, not published
+
+Context: the script that fills in missing translations was in Adventures, one campaign per run,
+while the English it translates is owned and published here.
+Chosen: `scripts/translate.mjs` runs over the manifest's campaigns, with authored text in
+`translations/authored/` and machine text in `translations/generated/`. The two helpers it shared
+with Adventures (`textIdentity`, `checkPlaceholders`) are copied into `scripts/translation-lib.mjs`
+and pinned by a test. Nothing is added to the published artifact; how the text reaches Adventures
+is undecided.
+Rejected: publishing Adventures' translate package for about sixty lines (more release machinery
+than code); listing campaigns by globbing the root (it also holds package.json and tsconfig.json);
+publishing sidecars now (changes what the site publishes, and Adventures reads its own copies).
+Reversibility: cheap — no published file or contract changes.
+
+---
+
 ### 2026-08-12 — Pin `engine/` to squash-merge commits on `main`, never to feature-branch tips
 
 Context: `engine/` was pinned to `4d48583`, the pre-squash tip of GameEngine's W74 authoring-seam

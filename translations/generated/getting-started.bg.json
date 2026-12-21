@@ -1,0 +1,283 @@
+{
+  "$comment": "Machine translation of getting-started 1.0.0 into bg by gpt-6-sol (codex). Not reviewed. Authored text in translations/authored/getting-started.bg.json wins.",
+  "origin": "machine",
+  "model": "gpt-6-sol",
+  "entries": {
+    "$catalog.contentNotice": {
+      "text": "Самоосъзнати глупости. От време на време — псувни. Никаква истинска опасност.",
+      "source": "05a21a32dd1860"
+    },
+    "$catalog.description": {
+      "text": "Интерактивно въведение, което Ви обяснява Adventures, като Ви кара да играете. Да го пропуснете е напълно приемливо. Да не го пропуснете — също.",
+      "source": "06cb9d901ddc6b"
+    },
+    "$catalog.duration": {
+      "text": "~4 мин (или ~4 секунди, ако го пропуснете)",
+      "source": "16b579d1db1851"
+    },
+    "$catalog.title": {
+      "text": "Първи стъпки",
+      "source": "181013f3c1c37b"
+    },
+    "gs.achievement_actually.description": {
+      "text": "Честно казано, не очаквахме някой да стигне дотук.",
+      "source": "13844d001d4968"
+    },
+    "gs.achievement_actually.name": {
+      "text": "Наистина чете упътването",
+      "source": "0277e76bab2f34"
+    },
+    "gs.achievement_escalation.description": {
+      "text": "Графът вече не върши работа. Бен също.",
+      "source": "1d4ef2fcc69585"
+    },
+    "gs.achievement_escalation.name": {
+      "text": "Пътят на ескалацията",
+      "source": "13659cee22e661"
+    },
+    "gs.achievement_meta.description": {
+      "text": "Научихте, че съществуват постижения, като получихте постижение за това, че сте научили, че съществуват постижения.",
+      "source": "185e96a3c66bd0"
+    },
+    "gs.achievement_meta.name": {
+      "text": "Отключено постижение: Отключено постижение",
+      "source": "0ebe85d4897419"
+    },
+    "gs.achievement_never.description": {
+      "text": "Пропуснахте упътването. Ще се оправите. Вероятно.",
+      "source": "12a82b1a7caf73"
+    },
+    "gs.achievement_never.name": {
+      "text": "Никога не чете упътването",
+      "source": "0cf5f9276ee7d2"
+    },
+    "gs.achievement_tried.description": {
+      "text": "Положихте усилие. Това всъщност е по-притеснително.",
+      "source": "19e4b2f481b1b2"
+    },
+    "gs.achievement_tried.name": {
+      "text": "Опита да прочете упътването",
+      "source": "101e301ed243bc"
+    },
+    "gs.achievements_explained.continue": {
+      "text": "Чудесно.",
+      "source": "0afae5e5512c6e"
+    },
+    "gs.achievements_explained.skip": {
+      "text": "Пропуснете увода...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.achievements_explained.text": {
+      "text": "Отключено постижение: Отключено постижение.\n\nНаучихте, че съществуват постижения, като получихте постижение за това, че сте научили, че съществуват постижения.",
+      "source": "148f248dcc1928"
+    },
+    "gs.achievements_intro.skip": {
+      "text": "Пропуснете увода...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.achievements_intro.text": {
+      "text": "За да стигнете до този ред, минахте през още една стъпка, за която не натиснахте нищо — възел без избори, който просто Ви препраща към следващия. Ако не го забелязахте, точно така трябва. Затова служат тези възли.\n\nКато стана дума за неща, които се случват, без да попълвате формуляр: двигателят следи и постиженията — те се отключват по време на историята, щом се изпълни някое условие, независимо дали някой го обявява.\n\nНапример. Точно сега изпълнявате едно такова условие.",
+      "source": "038f2ea5bc018b"
+    },
+    "gs.achievements_intro.what": {
+      "text": "Чакайте, какво отключих току-що?",
+      "source": "1af252c8c8b165"
+    },
+    "gs.branch_converge.continue": {
+      "text": "Продължете.",
+      "source": "1b47aa78cbe580"
+    },
+    "gs.branch_converge.skip": {
+      "text": "Пропуснете увода...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.branch_converge.text": {
+      "text": "И двата избора водят дотук.\n\nВиждате ли? Избори.\n\n(Казахте, че това звучи {first_take}. Ще го запомним — състоянието се запазва през цялото преминаване, не само при избора, при който го казахте.)",
+      "source": "1bcd174384d4fc"
+    },
+    "gs.branching_demo.complicated": {
+      "text": "Това звучи ненужно сложно.",
+      "source": "1e4968f2e93b5d"
+    },
+    "gs.branching_demo.powerful": {
+      "text": "Това звучи невероятно мощно.",
+      "source": "10b867156277f7"
+    },
+    "gs.branching_demo.skip": {
+      "text": "Пропуснете въведението...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.branching_demo.text": {
+      "text": "Системата позволява историята да се разклонява според избора Ви. Ето едно разклонение. Няма значение по кой път ще поемете.",
+      "source": "03c6cc10e003d4"
+    },
+    "gs.campaign_shapes.example": {
+      "text": "Покажете ми онова за семейната техническа поддръжка.",
+      "source": "05518fcc57a4ad"
+    },
+    "gs.campaign_shapes.skip": {
+      "text": "Пропуснете въведението...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.campaign_shapes.text": {
+      "text": "Ето какво хората пропускат: кампанията не е просто „изберете си приключение“. Тя е граф на решенията със съдържание, състояние, разклонения, запазване на напредъка и постижения. В него може да има комедия. Може да има и игра, практическо ръководство, стъпки за решаване на проблем, вътрешни инструкции, въведение в буквално каквото и да било или семейна техническа поддръжка.",
+      "source": "090e70d92d6c16"
+    },
+    "gs.campaign.description": {
+      "text": "Интерактивно въведение. Обяснява Adventures, като Ви кара да използвате Adventures. Можете да го пропуснете. Можете и да не го пропуснете.",
+      "source": "1b29c3aa0d6458"
+    },
+    "gs.campaign.title": {
+      "text": "Първи стъпки",
+      "source": "181013f3c1c37b"
+    },
+    "gs.closing.finish": {
+      "text": "Разгледайте рафта.",
+      "source": "12b4483a857153"
+    },
+    "gs.closing.text": {
+      "text": "Това е Adventures: система за графи, облечена в шлифер.\n\nПрез последните няколко минути използвахте разклонения, запазено състояние, постижение и вид възел, който никой не назова на глас. Няма какво повече да обясняваме. Остава само да играете.",
+      "source": "1b1a20dd70293b"
+    },
+    "gs.complete_ending.text": {
+      "text": "Обучението приключи.\n\nОтключено постижение: Наистина чете упътването. Честно казано, не очаквахме някой да стигне дотук.\n\nСега си изберете истинска кампания.",
+      "source": "0e99147ad15558"
+    },
+    "gs.content_composition_intro.shrug": {
+      "text": "—да, добре. Продължаваме.",
+      "source": "19c998acbd8d83"
+    },
+    "gs.content_composition_intro.skip": {
+      "text": "Пропуснете въведението...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.content_composition_intro.text": {
+      "text": "Не всяка кампания е и самотен остров. Съдържанието може да се комбинира — допълнителни възли и избори се добавят към съществуващ граф от отделен файл, без никой да пипа оригинала.\n\nКампаниите не са непременно изолирани. Друго съдържание може да—",
+      "source": "117d68f7e779f8"
+    },
+    "gs.escalation_ending.text": {
+      "text": "Бен не вдига.\n\nГрафът вече няма с какво да помогне. Бен също.",
+      "source": "02aa6d0a1520ae"
+    },
+    "gs.explain_engine.continue": {
+      "text": "Продължете.",
+      "source": "1c9eda3464596b"
+    },
+    "gs.explain_engine.skip": {
+      "text": "Пропуснете въведението...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.explain_engine.text": {
+      "text": "Adventures е малка платформа за играене — и създаване — на интерактивни истории, наречени кампании.\n\nКампанията е граф: възли с текст, избори, които разклоняват историята, състояние, което се запазва между изборите, и постижения, които се отключват, когато направите нещо забележително. Не Ви трябва профил, за да я прочетете.\n\nА този разговор? Той също е кампания. Използваме платформата, за да обясним платформата.",
+      "source": "0f4f0a96487207"
+    },
+    "gs.node_kinds.text": {
+      "text": "(не е показано — обикновен преходен възел `auto`; вижте началния ред на achievements_intro)",
+      "source": "1eb3ccd42b340a"
+    },
+    "gs.self_hosting_intro.continue": {
+      "text": "Разбрах.",
+      "source": "1023ce02331de0"
+    },
+    "gs.self_hosting_intro.skip": {
+      "text": "Пропуснете увода...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.self_hosting_intro.text": {
+      "text": "В бъдеще кампаниите няма да са само наши. Планът е Вие да създавате собствени графи и да решавате кой да има достъп до тях — всички, само Вие, хората с линк или потребителите на Ваш собствен сървър. Част от това вече е възможно. Друга част още не е. Казваме Ви кое е готово и кое предстои, вместо да се преструваме, че всичко е готово.",
+      "source": "07e1e02d3c6c88"
+    },
+    "gs.skip_ending.text": {
+      "text": "Пропуснато.\n\nНе Ви съдим. Е, може би мъничко.",
+      "source": "00f75ef86a4a89"
+    },
+    "gs.start.explain": {
+      "text": "Какво, мамка му, е това?",
+      "source": "0df3ff0e5f6c35"
+    },
+    "gs.start.skip": {
+      "text": "Пропуснете увода...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.start.text": {
+      "text": "Добре дошли в SubZeroDev.Adventures.\n\nТова май се нуждае от обяснение.",
+      "source": "182846f4f2e8c8"
+    },
+    "gs.tv_support_2.no": {
+      "text": "Не.",
+      "source": "09bbfa900fbd3c"
+    },
+    "gs.tv_support_2.text": {
+      "text": "Досие на случая: „Телевизорът ми не работи.“\n\nВключен ли е?",
+      "source": "01f8e7b5372e4d"
+    },
+    "gs.tv_support_2.yes": {
+      "text": "Да.",
+      "source": "1519aea62afa20"
+    },
+    "gs.tv_support_3.no": {
+      "text": "Не.",
+      "source": "09bbfa900fbd3c"
+    },
+    "gs.tv_support_3.text": {
+      "text": "Пише ли „НЯМА СИГНАЛ“?",
+      "source": "0e8b297a948a33"
+    },
+    "gs.tv_support_3.yes": {
+      "text": "Да.",
+      "source": "1519aea62afa20"
+    },
+    "gs.tv_support_4.continue": {
+      "text": "...Аха.",
+      "source": "1e95cca1903edf"
+    },
+    "gs.tv_support_4.text": {
+      "text": "Включете го.",
+      "source": "1310cb31aeb959"
+    },
+    "gs.tv_support_5.continue": {
+      "text": "Продължете.",
+      "source": "1b47aa78cbe580"
+    },
+    "gs.tv_support_5.text": {
+      "text": "Проверете избрания вход. HDMI 2 е. Винаги е HDMI 2.",
+      "source": "0dc24f55407e40"
+    },
+    "gs.tv_support_6.continue": {
+      "text": "Продължете.",
+      "source": "1b47aa78cbe580"
+    },
+    "gs.tv_support_6.text": {
+      "text": "Изключете го от контакта, пребройте до десет и го включете отново. Това решава шейсет процента от проблемите в сто процента от случаите.",
+      "source": "137e2f5771a4c9"
+    },
+    "gs.tv_support_end_maybe.call_ben": {
+      "text": "Обадете се на Бен.",
+      "source": "1e0a26f6dfc7d7"
+    },
+    "gs.tv_support_end_maybe.continue": {
+      "text": "Откажете се с достойнство и продължете.",
+      "source": "1f28bfc1f6fad1"
+    },
+    "gs.tv_support_end_maybe.text": {
+      "text": "Нищо не проработи.",
+      "source": "091540c87fbe2e"
+    },
+    "gs.tv_support_end_ok.continue": {
+      "text": "Добре. Продължете.",
+      "source": "0f385f56b91eeb"
+    },
+    "gs.tv_support_end_ok.skip": {
+      "text": "Пропуснете въведението...",
+      "source": "1ace183be3ec6d"
+    },
+    "gs.tv_support_end_ok.text": {
+      "text": "Това е целият оперативен наръчник. Не е по-смешен от истинските Ви оперативни наръчници. Горе-долу в това е смисълът.",
+      "source": "119f234b5ca492"
+    },
+    "gs.var_first_take.label": {
+      "text": "Първи опит",
+      "source": "14e9f050427f9d"
+    }
+  }
+}

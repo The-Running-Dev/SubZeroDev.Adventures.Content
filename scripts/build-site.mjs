@@ -1,6 +1,7 @@
 /**
  * Assembles dist/ -- what GitHub Pages serves at this repo's root -- from the published
- * manifest, plus a generated index.html so the root renders instead of 404ing.
+ * manifest, plus the translation sidecars under translations/ and a generated index.html so
+ * the root renders instead of 404ing.
  *
  * The artifact is built from the manifest's own file list rather than by copying the
  * repository root, which now holds the content *and* everything else (scripts/, site/, the
@@ -12,6 +13,7 @@ import { copyFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 import { MANIFEST_FILE, publishedFiles } from "./published.mjs";
+import { buildSidecars } from "./sidecars.mjs";
 
 const repoRoot = fileURLToPath(new URL("..", import.meta.url));
 const distDir = join(repoRoot, "dist");
@@ -29,6 +31,12 @@ await mkdir(distDir, { recursive: true });
 
 for (const file of await publishedFiles(repoRoot)) {
   await copyFile(join(repoRoot, file), join(distDir, file));
+}
+
+const sidecars = buildSidecars(repoRoot);
+await mkdir(join(distDir, "translations"), { recursive: true });
+for (const { file, sidecar } of sidecars) {
+  await writeFile(join(distDir, file), `${JSON.stringify(sidecar, null, 1)}\n`);
 }
 
 const manifest = JSON.parse(
@@ -86,5 +94,5 @@ const html = `<!doctype html>
 
 await writeFile(join(distDir, "index.html"), html);
 console.log(
-  `Built dist/ -- ${manifest.campaigns.length} campaigns + manifest.json + index.html`,
+  `Built dist/ -- ${manifest.campaigns.length} campaigns + manifest.json + index.html + ${sidecars.length} translation sidecars`,
 );
